@@ -401,6 +401,8 @@ The `urbanflow/ml` package depth is intentional: root-relative research paths re
 
 ## Reproduce validation
 
+See [local lifecycle and forecasting results](docs/LOCAL_LIFECYCLE_RESULTS.md) for the new chronological experiments, reproducible commands, and replay data contract.
+
 Use Python **3.14**. Clone the repository's `main` branch for the completed v4 research and frozen evidence:
 
 ```powershell
