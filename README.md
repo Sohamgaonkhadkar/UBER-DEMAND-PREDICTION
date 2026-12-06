@@ -381,11 +381,11 @@ Start with these records:
 
 The target is **retained completed Yellow Taxi trips per fitted region per 15-minute bin**, not all requests, all NYC pickups or latent unmet demand. Original coordinate-bearing records use fixed pickup/dropoff geographic bounds (latitude 40.60–40.85, longitude −74.05–−73.70), fare $0.50–81.00 and trip-distance 0.25–24.43 mile filters. Both pickup and dropoff must satisfy the geographic bounds. June was acquired from NYC Open Data dataset `uacg-pexx` using bounded, reusable day intervals; compatible historical sources and exact probes are recorded in the acquisition provenance.
 
-The original fitted scaler and 30 K-means centers remain fixed. `artifacts/advanced_20261102/geography.json` preserves their mean, scale and centers. Longitude is the first coordinate. Inverse-transforming gives the verified centroid for each model region ID. Neighborhood labels from earlier interfaces were not authoritative cluster identities; the serving application uses generic sector names and does not invent cluster polygons.
+The original fitted scaler and 30 K-means centers remain fixed. `artifacts/advanced_20261102/geography.json` preserves their mean, scale and centers. Longitude is the first coordinate. Inverse-transforming gives the verified centroid for each model region ID. The serving application uses coordinate-derived neighborhood or landmark names as display labels. The model continues to use the same 30 region IDs.
 
 The genuine dense panel spans January 1 through June 30, 2016, with zero bins retained under source-completeness assumptions and historical DST handling documented in the report. The canonical deployment observation panel is included. Research raw trip files, daily downloads and feature caches are deliberately omitted from Git. Intermediate exclusions and original hashes are recorded in `provenance/excluded_generated_artifacts.json` and `provenance/original_workspace.json`.
 
-Fare/distance/completion filters require post-trip information. Immediate availability of a completed-bin count is an idealized benchmark assumption. No independent production as-of feed certification, current-domain generalization, weather contribution, calibrated prediction intervals, validated whole-hybrid attribution or operational alerts is established by this work. July holiday robustness remains unvalidated.
+Fare/distance/completion filters require post-trip information. Immediate availability of a completed-bin count is an idealized benchmark assumption. The lifecycle demo detects late historical data using simulated availability timestamps. A production as-of feed, current-domain generalization, and July holiday robustness still require validation. The weather and uncertainty limitations remain documented with the evaluation.
 
 ## Layout
 
@@ -394,10 +394,13 @@ notebooks/                       Original research notebooks, including local im
 urbanflow/ml/advanced/           Causal features, comparisons and calendar-feedback model
 urbanflow/ml/nextgen/            Profile/adaptation/calibration research
 urbanflow/ml/v4/                 Acquisition, alternatives, frozen protocol and tests
+urbanflow/ml/lifecycle/          Paired experiments, as-of input validation and candidate packages
 urbanflow/backend/               Preserved historical research/API compatibility source
 urbanflow/tests/                 Preserved core research and backend tests
 artifacts/                       Canonical candidates, panels, schemas and numeric evidence
 reports/                         Detailed research reports and diagnostics
+reports/local_lifecycle/         Reproduced June benchmark and paired development ledgers
+docs/ARCHITECTURE.md             Current research and release data flow
 provenance/                      Original hashes/status and generated-output exclusion ledger
 requirements-local-lock.txt      Exact tested research environment
 pytest.ini                      Portable package/test discovery
