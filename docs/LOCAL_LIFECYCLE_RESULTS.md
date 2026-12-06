@@ -6,7 +6,7 @@ The inspected default and requested branch were both `main`. Research started at
 
 ## June 2016 baseline reproduction
 
-I recomputed metrics from the sealed arrays and reran portable inference against all 55 original origins, each 13 elapsed hours apart. Each method used the same 79,200 outcome points across 30 regions and 48 leads. Frozen v4 and weather forecasts agreed with the archived paths within `1.14e-13` retained trips per point. The weekly seasonal reference agreed exactly. The original June benchmark and model artifacts remain byte-identical in Git.
+I recomputed metrics from the sealed arrays and reran portable inference against all 55 original origins, each 13 elapsed hours apart. Each method used the same 79,200 outcome points across 30 regions and 48 leads. Frozen v4 and weather forecasts agreed with the archived paths within `1.14e-13` retained trips per point. The weekly seasonal reference agreed exactly. The original June benchmark and model artifacts remain byte-identical in Git. The [frozen audit ledger](../reports/local_lifecycle/june_audit.json) includes every individual lead.
 
 | Forecast on June 2016 | 15-min WAPE | Cumulative 12-h WAPE | Lead-48 WAPE | 12-h MAE | 12-h bias |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -36,7 +36,7 @@ The archived March–May fold forecasts are out-of-fold predictions of the v4 re
 | Regional median by lead group | 8.0479% | 11.3822% | 11.7034% | 14.7334 | +0.2616% | [−0.0269, +0.0073] |
 | Pooled direct residual booster | 8.0786% | 11.3705% | 11.7353% | 14.7182 | +0.3638% | [−0.0447, +0.0503] |
 
-The paired bootstrap uses 1,000 resamples of three consecutive origins, separately within each evaluation fold, and pools the resampled absolute error and actual counts. Positive gain means the challenger lowered WAPE. Per-lead metrics for all 48 leads, fold scores, counts, and latency samples' summary are produced in `development.json`.
+The paired bootstrap uses 1,000 resamples of three consecutive origins, separately within each evaluation fold, and pools the resampled absolute error and actual counts. Positive gain means the challenger lowered WAPE. The [development ledger](../reports/local_lifecycle/development.json) includes all 48 leads, fold scores, counts, and latency summaries.
 
 The regional diagnosis motivates calibration, but the fitted bias did not generalize consistently. v4's highest regional WAPE values were in regions 2, 24 and 28 at 37.92%, 35.45% and 32.17%. Those regions each account for less than 0.23% of evaluated volume. Region 24 was underforecast by 11.10%. Low-count rows below 34 trips had 27.72% WAPE versus 9.35% for rows with at least 171 trips. The thresholds were taken from March counts, and April–May realized volumes were used only to describe error. The v4 peak-hour slice was 10.72% WAPE, compared with 11.73% for other hours. Lead-48 WAPE exceeded first-step WAPE by 3.67 points.
 
