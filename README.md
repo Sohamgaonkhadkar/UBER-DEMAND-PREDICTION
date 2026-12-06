@@ -411,10 +411,10 @@ The `urbanflow/ml` package depth is intentional: root-relative research paths re
 
 See [local lifecycle and forecasting results](docs/LOCAL_LIFECYCLE_RESULTS.md) for the new chronological experiments, reproducible commands, and replay data contract.
 
-Use Python **3.14**. Clone the repository's `main` branch for the completed v4 research and frozen evidence:
+Use Python **3.14**. Clone `urbanflow-lifecycle` for the frozen v4 evidence and the current challenger experiments.
 
 ```powershell
-git clone --branch main https://github.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION.git Model-Experimentation
+git clone --branch urbanflow-lifecycle https://github.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION.git Model-Experimentation
 cd Model-Experimentation
 ```
 
@@ -462,7 +462,7 @@ the selected v4 artifact and its sealed evaluation evidence remain immutable.
 
 ## Operational relationship
 
-This research checkout owns experiments and evidence. The deployment checkout owns a compact checked-in runtime bundle, genuine observation seed, stable API contract, cinematic frontend, Compose definition and integration tests. Neither depends on the other's local filesystem path. No secrets, environment directories, raw trip exports or generated model-search checkpoints should be committed. Hashes identify the selected artifact in both repositories; no model was retrained during final integration.
+This checkout owns evaluation evidence, offline challenger training and candidate packaging. The serving checkout owns frozen inference, the event-time replay ledger, the model release gate and the operations dashboard. Runtime inference uses its packaged model and historical panel. Reproduction commands take the required cross-repository directories explicitly. Hashes link each candidate to the frozen model and schema. [Research architecture](docs/ARCHITECTURE.md)
 
 ## License and third-party materials
 

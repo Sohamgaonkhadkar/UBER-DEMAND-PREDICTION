@@ -14,7 +14,7 @@ flowchart LR
     June["Sealed June 2016 benchmark"] --> Audit["Independent v4 reproduction"]
 ```
 
-## Two evaluation paths
+## Evaluation paths
 
 | Path | Inputs and output |
 | --- | --- |
