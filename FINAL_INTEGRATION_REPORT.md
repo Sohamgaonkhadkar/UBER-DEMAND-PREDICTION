@@ -1,5 +1,7 @@
 # UrbanFlow AI — Final Integration Report
 
+This report records the frozen-model integration. The later lifecycle branch adds chronological challenger experiments, replay-based training exports, and the serving release workflow. [Current results](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Research architecture](docs/ARCHITECTURE.md)
+
 Verified on November 2, 2026. The finalized v4 artifact is integrated without retraining. The exact supplied cinematic ZIP supplies the frontend design. The application is a tested **historical 2016 forecasting platform**; it does not claim current live demand, weather, calibrated prediction bands or operational alerts.
 
 ## Final local organization

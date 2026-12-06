@@ -2,7 +2,7 @@
 
 Keep the existing research and serving repositories. This upgrade uses the same completed-trip target, 30 fitted regions, feature order, New York event time and 15-minute to 12-hour forecast contract. Research owns fitting and evidence. Serving owns the portable model contract, replay, registry, API and operational view. A future benchmark that forecasts TLC taxi-zone targets or actual ride requests would need its own task definition and release history.
 
-The inspected default and requested branch were both `main`. Research started at `dcb17f404d0e5d9083b0db21877d54508a28a5a0` and serving at `f2c405ba295bd02fb52b4911c8b85123e52ccb31`. Work is on the local `urbanflow-lifecycle` branch of each repository.
+The inspected default and requested branch were both `main`. Research started at `dcb17f404d0e5d9083b0db21877d54508a28a5a0` and serving at `f2c405ba295bd02fb52b4911c8b85123e52ccb31`. The research and serving changes are on `urbanflow-lifecycle`. The local release workflow and hosted read-only demo are described in [the current architecture](ARCHITECTURE.md).
 
 ## June 2016 baseline reproduction
 

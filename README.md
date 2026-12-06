@@ -7,7 +7,7 @@
 66.9 million retained historical trips, causal multi-step inference, and a frozen
 June 2016 evaluation.**
 
-This repository preserves the research behind UrbanFlow AI's 30-region, 15-minute NYC taxi demand forecasting model: original notebooks, causal feature code, bounded model comparisons, protocols, frozen artifacts and evaluation evidence. The [deployment platform](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/tree/main) serves the selected model through FastAPI and the finalized cinematic frontend.
+This repository preserves the research behind UrbanFlow AI's 30-region, 15-minute NYC taxi demand forecasting model: original notebooks, causal feature code, bounded model comparisons, protocols, frozen artifacts and evaluation evidence. The [deployment platform](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/tree/urbanflow-lifecycle) serves the selected model through FastAPI and the finalized cinematic frontend.
 
 The selected **v4 calendar-feedback** model combines gradient boosting,
 training-only calendar structure and causal recursive feedback. This repository
@@ -16,6 +16,12 @@ selection protocols, acquisition provenance, frozen artifacts, sealed prediction
 arrays and executable validation tests.
 
 **Maps:** [Original pickup-cluster image](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/main/docs/legacy/pickup-clusters-original.png) · [Verified geographic centroids](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/main/docs/figures/verified-region-centroids.png) · [Map gallery](#maps-and-research-figures)
+
+## Lifecycle update
+
+The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares three post-forecast corrections on 161,280 aligned April–May outcomes, and packages candidates for the serving-side release gate. **Frozen v4 remains the default.** The most promising numerical change was 0.0019 WAPE points and the paired interval spans zero. A compatible untouched later holdout remains unavailable.
+
+[Research results and reproduction commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Current architecture](docs/ARCHITECTURE.md) · [Serving dashboard and release notes](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
 
 ## Project at a glance
 
@@ -37,6 +43,8 @@ is historical; it does not establish current operational performance.
 
 ## Contents
 
+- [Lifecycle update](#lifecycle-update)
+- [Research architecture](docs/ARCHITECTURE.md)
 - [Final result](#final-result)
 - [Maps and research figures](#maps-and-research-figures)
 - [Mathematical formulation](#mathematical-formulation)
