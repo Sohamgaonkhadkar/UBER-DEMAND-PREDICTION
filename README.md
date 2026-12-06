@@ -21,7 +21,7 @@ arrays and executable validation tests.
 
 The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares three post-forecast corrections on 161,280 aligned April–May outcomes, and packages candidates for the serving-side release gate. **Frozen v4 remains the default.** The most promising numerical change was 0.0019 WAPE points and the paired interval spans zero. A compatible untouched later holdout remains unavailable.
 
-[Research results and reproduction commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Current architecture](docs/ARCHITECTURE.md) · [Serving dashboard and release notes](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
+[Research results and reproduction commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Current architecture](docs/ARCHITECTURE.md) · [Serving dashboard and release notes](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md) · [Hosted replay preview](https://urbanflow-2uqdgdx0b-gaonkhadkarsoham2006-5043.vercel.app/#/model)
 
 ## Project at a glance
 
