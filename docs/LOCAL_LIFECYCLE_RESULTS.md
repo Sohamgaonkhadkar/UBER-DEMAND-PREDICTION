@@ -80,6 +80,35 @@ PYTHONPATH=urbanflow ../serving/.venv/bin/python -m ml.lifecycle.prepare_replay 
 
 Use the serving runbook to ingest the validated batch, replay it, export complete outcomes, train a challenger from the export and evaluate it on later compatible data.
 
+## Reproduced replay candidate and availability test
+
+The [serving training runbook](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LOCAL_LIFECYCLE.md#train-a-candidate-from-real-replay-outcomes) stages the checked-in panel, issues three nonoverlapping 48-step forecasts and exports their complete paths. From the research root, consume that export and write a model package and its manifest.
+
+```sh
+PYTHONPATH=urbanflow ../serving/.venv/bin/python -m ml.lifecycle.train_replay \
+  --export ../serving/.local-replay/training.json \
+  --feature-schema ../serving/backend/bundle/feature_schema.json \
+  --out ../serving/.local-replay/replay-candidate.json \
+  --manifest ../serving/.local-replay/replay-training-manifest.json
+```
+
+The export contains 4,320 outcomes from June 3–4, 2016 across 30 regions and 48 leads. The median additive correction uses five lead groups and 0.5 shrinkage. Cumulative WAPE on the fitting sample was 11.4629% for frozen v4 and 10.6718% for the fitted candidate. These are in-sample diagnostics. The [run manifest](../reports/local_lifecycle/replay_training_manifest.json) records the data fingerprint, original-scale scores, package hashes, implementation hash and dependency versions. Registration alone leaves the historical registry on v4.
+
+Regenerate the small coordinate-bearing trip fixture used by the serving regression:
+
+```sh
+PYTHONPATH=urbanflow ../serving/.venv/bin/python -m ml.lifecycle.prepare_replay \
+  --trips urbanflow/tests/fixtures/availability/trips.csv \
+  --seals urbanflow/tests/fixtures/availability/seals.csv \
+  --geography ../serving/backend/bundle/geography.json \
+  --batch-id synthetic-trip-availability \
+  --out ../serving/backend/tests/fixtures/trip_availability.json
+```
+
+The fixture has two copies of one trip. It was picked up at 12:07, stayed in flight across the 12:15 issuance, completed at 12:22 and arrived at 12:24. At 12:30 a source seal finalizes the 12:00 quarter. The serving test verifies that the original forecast bytes remain unchanged and the complete label contains one retained trip even after retries of the batch. [Serving availability test](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/backend/tests/test_operations.py)
+
+The [serving HTTP recording](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/lifecycle-http-verification.json) separately exercises a synthetic release through both ordinary prediction routes. It captures returned values, checksums, rejection, promotion and rollback, then confirms the persisted results across separate Uvicorn processes.
+
 ## What the work supports on a résumé
 
 - Reproduced a 79,200-point frozen spatiotemporal benchmark across 55 origins and independently matched serving predictions to archived inference.

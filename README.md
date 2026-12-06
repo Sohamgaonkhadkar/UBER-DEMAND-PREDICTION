@@ -19,9 +19,9 @@ arrays and executable validation tests.
 
 ## Lifecycle update
 
-The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares three post-forecast corrections on 161,280 aligned April–May outcomes, and packages candidates for the serving-side release gate. **Frozen v4 remains the default.** The most promising numerical change was 0.0019 WAPE points and the paired interval spans zero. A compatible untouched later holdout remains unavailable.
+The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares three post-forecast corrections on 161,280 aligned April–May outcomes, and packages candidates for the serving-side release gate. **Frozen v4 remains the champion.** The most promising numerical change was 0.0019 WAPE points and the paired interval spans zero. A compatible untouched later holdout remains unavailable. A separate replay fit uses 4,320 completed outcome points. Its manifest records fit-only metrics and hashes. The trip availability fixture verifies an in-flight trip and duplicate labels through the serving replay ledger.
 
-[Research results and reproduction commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Current architecture](docs/ARCHITECTURE.md) · [Serving dashboard and release notes](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md) · [Hosted replay preview](https://urbanflow-2uqdgdx0b-gaonkhadkarsoham2006-5043.vercel.app/#/model)
+[Research results and commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Architecture](docs/ARCHITECTURE.md) · [Training manifest](reports/local_lifecycle/replay_training_manifest.json) · [Model Operations screenshots and release evidence](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
 
 ## Project at a glance
 
@@ -34,7 +34,7 @@ The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares t
 | Selected model | XGBoost with recursive calendar feedback; 46 fitted features |
 | Primary result | 9.7507% WAPE at one step; 11.6086% cumulative WAPE over 48 steps |
 | Primary evaluation | 55 non-overlapping June origins; 79,200 region/lead predictions |
-| Validation | 118 research tests passed in the recorded integration run |
+| Validation | 120 research tests passed in the lifecycle run |
 
 The project demonstrates chronological evaluation, training/inference feature
 agreement, original-scale count forecasting, regional consistency, and a clear
@@ -430,7 +430,7 @@ py -3.14 -m venv .venv
 .venv\Scripts\python.exe -m pytest -q
 ```
 
-The suite covers causal lags, batch/training feature agreement, recursive joint feedback, future poisoning, original-scale transforms, calendar behavior, DST handling, API validation, coarse temporal coherence, acquisition retries and cached feature identity. The executed integration validation passed **106 core tests plus 12 v4 tests**. Detailed commands, environment and warnings are in `FINAL_INTEGRATION_REPORT.md`.
+The suite covers causal lags, batch/training feature agreement, recursive joint feedback, future poisoning, original-scale transforms, calendar behavior, DST handling, API validation, coarse temporal coherence, acquisition retries and cached feature identity. The lifecycle regression run passed **120 tests**, including the frozen research suite and replay input tests. Detailed commands, environment and warnings are in `FINAL_INTEGRATION_REPORT.md`.
 
 For application inference and the minimal dependency set, use the separate deployment repository; it requires neither the full experiment stack nor raw data. Its acceptance tests independently recompute June metrics and compare the portable frozen artifact with sealed predictions.
 

@@ -50,15 +50,19 @@ def main():
     parser.add_argument("--export", type=Path, required=True)
     parser.add_argument("--feature-schema", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--manifest", type=Path, help="Write artifact checksums, training provenance and metrics.")
     args = parser.parse_args()
     payload = json.loads(args.export.read_text())
     if sha(args.feature_schema) != payload["contract"]["feature_schema_sha256"]:
         raise ValueError("Training feature schema differs from the replay model.")
     package = train(payload, json.loads(args.feature_schema.read_text())["feature_columns"])
     write(args.out, package)
-    print(json.dumps(dict(model_id=package["model_id"],
+    manifest = dict(model_id=package["model_id"], artifact=args.out.name, file_sha256=sha(args.out),
         artifact_sha256=hashlib.sha256(canonical(package).encode()).hexdigest(),
-        run=package["run"]), indent=2))
+        scope=package["scope"], type=package["type"], contract=package["contract"], run=package["run"])
+    if args.manifest:
+        write(args.manifest, manifest)
+    print(json.dumps(manifest, indent=2))
 
 
 if __name__ == "__main__":
