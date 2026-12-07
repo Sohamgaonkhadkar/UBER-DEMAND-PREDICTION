@@ -1,0 +1,27 @@
+---
+config:
+  htmlLabels: false
+  theme: base
+  deterministicIds: true
+  themeVariables:
+    fontFamily: Arial, sans-serif
+    fontSize: 16px
+    primaryColor: "#eef5ff"
+    primaryTextColor: "#162d46"
+    primaryBorderColor: "#5278a1"
+    lineColor: "#527da7"
+    edgeLabelBackground: "#f3f8ff"
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 20
+    rankSpacing: 26
+    curve: linear
+---
+flowchart TD
+  accTitle: Research replay training and release
+  Bins["Sealed replay bins"] --> Ledger["Issue forecasts<br/>and score later"]
+  Ledger --> Export["Export complete<br/>nonoverlapping paths"]
+  Export --> Fit["Fit candidate offline"]
+  Fit --> Package["JSON, manifest<br/>and fingerprints"]
+  Package --> Gate["Serving release gate"]
+  Holdout["Independent<br/>later holdout"] --> Gate

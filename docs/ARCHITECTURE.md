@@ -6,23 +6,9 @@ UrbanFlow forecasts retained completed NYC Yellow Taxi pickups for 30 fitted reg
 
 Completed trips need stable trip IDs and pickup and dropoff coordinates. The adapter applies coordinate, fare, and distance filters, deduplicates each source trip, and assigns pickups with the frozen scaler and nearest of 30 MiniBatch K-means centers. Dense counts include genuine zeros.
 
-```mermaid
----
-config:
-  htmlLabels: false
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 24
-    rankSpacing: 32
-    curve: linear
----
-flowchart TD
-  Trips["Filtered, deduped<br/>completed trips"] --> Region["Assign fixed region"]
-  Geo["Offline scaler<br/>and 30 centers"] --> Region
-  Region --> Panel["15-minute counts<br/>by region"]
-  Panel --> Replay["Counts with event<br/>and seal times"]
-  Seals["Source arrival<br/>and seal logs"] --> Replay
-```
+![Filtered completed trips map to frozen regions. Regional pickup counts combine with source logs to record when each bin becomes available.](diagrams/trip-preparation.svg)
+
+[Mermaid source](diagrams/trip-preparation.mmd)
 
 Pickup time determines the target quarter. The bin seal determines availability and follows both dropoff and feed arrival. The frozen aggregate has no per-trip arrival record. [Data contract and reproduction](LOCAL_LIFECYCLE_RESULTS.md#reproduce-the-experiments)
 
@@ -51,24 +37,9 @@ The sealed June test is a separate run of frozen v4. Its evidence powers the ser
 
 ## Replay training and release handoff
 
-```mermaid
----
-config:
-  htmlLabels: false
-  flowchart:
-    htmlLabels: false
-    nodeSpacing: 24
-    rankSpacing: 32
-    curve: linear
----
-flowchart TD
-  Bins["Sealed replay bins"] --> Ledger["Issue forecasts<br/>and score later"]
-  Ledger --> Export["Export complete<br/>nonoverlapping paths"]
-  Export --> Fit["Fit candidate offline"]
-  Fit --> Package["JSON, manifest<br/>and fingerprints"]
-  Package --> Gate["Serving release gate"]
-  Holdout["Independent<br/>later holdout"] --> Gate
-```
+![Sealed bins feed replay, delayed scoring, and offline candidate training. A compatible independent holdout is required at the serving release gate.](diagrams/replay-release.svg)
+
+[Mermaid source](diagrams/replay-release.mmd)
 
 | Path | Evidence |
 | --- | --- |
