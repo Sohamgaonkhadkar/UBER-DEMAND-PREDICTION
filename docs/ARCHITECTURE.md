@@ -2,29 +2,73 @@
 
 UrbanFlow forecasts retained completed NYC Yellow Taxi pickups for 30 fitted regions at quarter-hour resolution, up to 12 hours out. The research repository owns feature generation, fitting, evaluation and artifact packaging. The serving repository owns immutable forecast issuance, outcome processing, model decisions and visualization. [Serving architecture](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/ARCHITECTURE.md)
 
+## Data preparation
+
+Completed trips need stable trip IDs and pickup and dropoff coordinates. The adapter applies coordinate, fare, and distance filters, deduplicates each source trip, and assigns pickups with the frozen scaler and nearest of 30 MiniBatch K-means centers. Dense counts include genuine zeros.
+
 ```mermaid
-flowchart TB
-    Trips["Coordinate-bearing completed trips"] --> Target["Stable trip IDs, coordinate / fare / distance filters"]
-    Geo["Offline fit: scaler and 30 MiniBatch K-means centers"] --> Regions
-    Target --> Regions["Scale pickups and assign to nearest fixed center"]
-    Regions --> Panel["Dense 15-minute counts by pickup quarter and region"]
-    Panel --> Features["Ordered causal lags, rolling windows, time and calendar features"]
-    Panel --> AsOf["Regional observations with event and availability times"]
-    Seals["Feed arrival records and independent interval seals"] --> AsOf
-    AsOf --> Ledger["Local ledger issues as-of forecasts and scores delayed labels"]
-    Ledger --> Outcomes
-    Features --> Folds["Chronological folds: March to April, March–April to May"]
-    Folds --> Paths["Frozen-recipe v4 recursive forecasts on each evaluation fold"]
-    Paths --> Comparisons["Paired median calibrations and direct residual booster"]
-    Comparisons --> Estimates["All-lead error, regional slices and paired block bootstrap"]
-    Features --> June["Sealed June benchmark with frozen v4"]
-    June --> Evidence["Serving /model/metrics and opening Model Operations view"]
-    Outcomes["Serving ledger: completed, nonoverlapping forecast windows"] --> LocalFit["Offline replay candidate fit"]
-    LocalFit --> Manifest["JSON artifact, manifest, data and feature fingerprints"]
-    Manifest --> Gate["Serving release gate, later compatible holdout only"]
+---
+config:
+  htmlLabels: false
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 24
+    rankSpacing: 32
+    curve: linear
+---
+flowchart TD
+  Trips["Filtered, deduped<br/>completed trips"] --> Region["Assign fixed region"]
+  Geo["Offline scaler<br/>and 30 centers"] --> Region
+  Region --> Panel["15-minute counts<br/>by region"]
+  Panel --> Replay["Counts with event<br/>and seal times"]
+  Seals["Source arrival<br/>and seal logs"] --> Replay
 ```
 
-Final counts use pickup time for the target and source sealing time for visibility. Each raw trip's dropoff and arrival must be at or before its bin's seal. Both pickup and dropoff coordinates are needed for the original filters. The replay adapter validates the seal chronology, deduplicates stable trip IDs and emits all 30 region counts, including zeros. The frozen aggregate predates the ledger and has no per-trip arrival record. [Data contract and reproduction](LOCAL_LIFECYCLE_RESULTS.md#reproduce-the-experiments)
+Pickup time determines the target quarter. The bin seal determines availability and follows both dropoff and feed arrival. The frozen aggregate has no per-trip arrival record. [Data contract and reproduction](LOCAL_LIFECYCLE_RESULTS.md#reproduce-the-experiments)
+
+## Chronological evaluation
+
+Ordered causal lags, rolling windows, time and calendar features feed the v4 recipe. Fit on March and evaluate on April, then fit on March–April and evaluate on May. Paired regional median corrections and the direct residual booster use aligned paths. Compare each lead and region, with paired block bootstrap intervals.
+
+```mermaid
+---
+config:
+  htmlLabels: false
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 24
+    rankSpacing: 32
+    curve: linear
+---
+flowchart TD
+  Features["Ordered causal<br/>features"] --> Folds["Chronological<br/>development folds"]
+  Folds --> Paths["Recursive v4<br/>fold forecasts"]
+  Paths --> Compare["Paired challenger<br/>evaluation"]
+  Compare --> Evidence["Lead and regional<br/>error with intervals"]
+```
+
+The sealed June test is a separate run of frozen v4. Its evidence powers the serving `/model/metrics` endpoint and the opening Model Operations view. [Evaluation results](LOCAL_LIFECYCLE_RESULTS.md)
+
+## Replay training and release handoff
+
+```mermaid
+---
+config:
+  htmlLabels: false
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 24
+    rankSpacing: 32
+    curve: linear
+---
+flowchart TD
+  Bins["Sealed replay bins"] --> Ledger["Issue forecasts<br/>and score later"]
+  Ledger --> Export["Export complete<br/>nonoverlapping paths"]
+  Export --> Fit["Fit candidate offline"]
+  Fit --> Package["JSON, manifest<br/>and fingerprints"]
+  Package --> Gate["Serving release gate"]
+  Holdout["Independent<br/>later holdout"] --> Gate
+```
 
 | Path | Evidence |
 | --- | --- |

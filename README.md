@@ -160,14 +160,23 @@ Training labels end at **May 31, 2016 21:45 America/New_York**. The exclusive tr
 
 
 ```mermaid
-flowchart LR
-  Source[Historical coordinate-bearing taxi records] --> Panel[Fixed regions and 15-minute counts]
-  Panel --> Features[Causal features and calendar context]
-  Features --> Development[Chronological development comparisons]
-  Development --> Freeze[Frozen selection and May cutoff]
-  Freeze --> June[Sealed June evaluation]
-  June --> Artifact[Versioned artifact and evidence]
-  Artifact --> Serving[Separate deployment platform]
+---
+config:
+  htmlLabels: false
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 24
+    rankSpacing: 32
+    curve: linear
+---
+flowchart TD
+  Trips["Historical taxi trips<br/>with coordinates"] --> Panel["Fixed regions<br/>15-minute counts"]
+  Panel --> Features["Causal features<br/>and calendar"]
+  Features --> Develop["Chronological<br/>development folds"]
+  Develop --> Freeze["Frozen v4<br/>May training cutoff"]
+  Freeze --> June["Sealed June test"]
+  June --> Publish["Model package<br/>and test evidence"]
+  Publish --> Serving["Serving repository"]
 ```
 
 This diagram describes the completed research sequence. June outcomes are now
