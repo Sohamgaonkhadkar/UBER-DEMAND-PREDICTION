@@ -220,7 +220,7 @@ actual demand; $`R^2`$ requires nonzero actual variance. A zero denominator yiel
 
 ## Reproduce the experiments
 
-Use Python 3.14. The tested research environment is recorded in [requirements-local-lock.txt](requirements-local-lock.txt). From the repository root on Windows:
+Use Python 3.14. The tested research environment is recorded in [requirements-local-lock.txt](requirements-local-lock.txt). From the repository root on Windows, create the environment and run the tests.
 
 ```powershell
 py -3.14 -m venv .venv
@@ -228,7 +228,7 @@ py -3.14 -m venv .venv
 .venv\Scripts\python.exe -m pytest -q
 ```
 
-The training and validation contracts live under `urbanflow/ml/v4` and `urbanflow/ml/lifecycle`. Raw files and intermediate caches are omitted from Git. Follow the frozen acquisition and cutoff protocol before any original-v4 refit. For the reproducible challenger experiments, place the serving checkout alongside this one and use its tested Python environment:
+The training and validation contracts live under `urbanflow/ml/v4` and `urbanflow/ml/lifecycle`. Raw files and intermediate caches are omitted from Git. Follow the frozen acquisition and cutoff protocol before any original-v4 refit. To run the challenger experiments, place the serving checkout alongside this one and use its tested Python environment.
 
 ```sh
 PYTHONPATH=urbanflow ../serving/.venv/bin/python -m ml.lifecycle.benchmark \
