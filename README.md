@@ -15,13 +15,13 @@ provides the evidence needed to inspect the result: ordered feature schemas,
 selection protocols, acquisition provenance, frozen artifacts, sealed prediction
 arrays and executable validation tests.
 
-**Maps:** [Original pickup-cluster image](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/main/docs/legacy/pickup-clusters-original.png) · [Verified geographic centroids](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/main/docs/figures/verified-region-centroids.png) · [Map gallery](#maps-and-research-figures)
+**Maps:** [Original pickup-cluster image](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/urbanflow-lifecycle/docs/legacy/pickup-clusters-original.png) · [Verified geographic centroids](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/urbanflow-lifecycle/docs/figures/verified-region-centroids.png) · [Map gallery](#maps-and-research-figures)
 
 ## Lifecycle update
 
-The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares three post-forecast corrections on 161,280 aligned April–May outcomes, and packages candidates for the serving-side release gate. **Frozen v4 remains the champion.** The most promising numerical change was 0.0019 WAPE points and the paired interval spans zero. A compatible untouched later holdout remains unavailable. A separate replay fit uses 4,320 completed outcome points. Its manifest records fit-only metrics and hashes. The trip availability fixture verifies an in-flight trip and duplicate labels through the serving replay ledger.
+The `urbanflow-lifecycle` branch reproduces the sealed June evidence, compares three post-forecast corrections on 161,280 aligned April–May outcomes, and packages candidates for the serving-side release gate. **Frozen v4 remains the champion.** The most promising numerical change was 0.0019 WAPE points and the paired interval spans zero. A compatible untouched later holdout remains unavailable. A separate replay fit uses 4,320 completed outcome points. Its manifest records fit-only metrics and hashes. The trip availability fixture verifies an in-flight trip and duplicate labels through the serving replay ledger. The companion application opens on the sealed June benchmark and labels the release demo as synthetic.
 
-[Research results and commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Architecture](docs/ARCHITECTURE.md) · [Training manifest](reports/local_lifecycle/replay_training_manifest.json) · [Model Operations screenshots and release evidence](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
+[Research results and commands](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Serving setup](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LOCAL_LIFECYCLE.md) · [Architecture](docs/ARCHITECTURE.md) · [Training manifest](reports/local_lifecycle/replay_training_manifest.json) · [Model Operations screenshots and release evidence](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
 
 ## Project at a glance
 
@@ -77,7 +77,7 @@ WAPE is `100 × Σ|prediction − actual| / Σ|actual|`. Lower is better; these 
 
 ### Original pickup-cluster visualization
 
-![Original standardized-coordinate pickup-cluster figure](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/main/docs/legacy/pickup-clusters-original.png)
+![Original standardized-coordinate pickup-cluster figure](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/urbanflow-lifecycle/docs/legacy/pickup-clusters-original.png)
 
 The original spatial figure from the earlier README is preserved byte-for-byte.
 Its axes show transformed coordinates, not geographic degrees; the original
@@ -86,7 +86,7 @@ centroid coordinates are shown in the verified figure below.
 
 ### Verified geographic centroids
 
-![All 30 fitted regional centroids and central NYC detail](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/main/docs/figures/verified-region-centroids.png)
+![All 30 fitted regional centroids and central NYC detail](https://raw.githubusercontent.com/Sohamgaonkhadkar/UBER-DEMAND-PREDICTION/urbanflow-lifecycle/docs/figures/verified-region-centroids.png)
 
 This figure inverse-transforms the frozen scaler and K-means centers. Numbers are
 the actual model region IDs; the dashed box selects the detail panel. These are

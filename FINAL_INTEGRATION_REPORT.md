@@ -6,7 +6,7 @@ Frozen v4 retains the historical champion role. The paired April–May developme
 
 The reproducible replay fit uses 4,320 completed outcome points. The model manifest captures the training cutoff, environment, feature schema, data and artifact SHA-256, and in-sample scores. The availability fixture covers an in-flight trip, a later source seal and duplicate trip and label ingestion. The serving release recording covers both ordinary prediction routes and separate process restarts. [Training manifest](reports/local_lifecycle/replay_training_manifest.json) · [Serving HTTP evidence](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/lifecycle-http-verification.json)
 
-The lifecycle research suite passed 120 tests. Desktop and mobile application screenshots are maintained in the serving repository. [Lifecycle release and screenshots](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
+The lifecycle research suite passed 120 tests. The serving repository maintains desktop and mobile screenshots of the June benchmark, the explicitly labelled synthetic release demo and the forecast pipeline. [Lifecycle release and screenshots](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-lifecycle/docs/LIFECYCLE_RELEASE.md)
 
 ## Frozen integration record
 

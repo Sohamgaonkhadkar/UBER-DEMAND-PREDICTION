@@ -5,21 +5,25 @@ UrbanFlow forecasts retained completed NYC Yellow Taxi pickups for 30 fitted reg
 ```mermaid
 flowchart TB
     Trips["Coordinate-bearing completed trips"] --> Target["Stable trip IDs, coordinate / fare / distance filters"]
-    Target --> Panel["Frozen scaler and K-means, dense counts by pickup quarter"]
-    Seals["Feed arrival records and independent interval seals"] --> AsOf
+    Geo["Offline fit: scaler and 30 MiniBatch K-means centers"] --> Regions
+    Target --> Regions["Scale pickups and assign to nearest fixed center"]
+    Regions --> Panel["Dense 15-minute counts by pickup quarter and region"]
+    Panel --> Features["Ordered causal lags, rolling windows, time and calendar features"]
     Panel --> AsOf["Regional observations with event and availability times"]
-    AsOf --> Features["Causal lags, rolling windows and training-only calendar profiles"]
+    Seals["Feed arrival records and independent interval seals"] --> AsOf
+    AsOf --> Outcomes
     Features --> Folds["Chronological folds: March to April, March–April to May"]
     Folds --> Paths["Frozen-recipe v4 recursive forecasts on each evaluation fold"]
     Paths --> Comparisons["Paired median calibrations and direct residual booster"]
     Comparisons --> Estimates["All-lead error, regional slices and paired block bootstrap"]
-    Features --> June["Sealed June benchmark replay"]
+    Features --> June["Sealed June benchmark with frozen v4"]
+    June --> Evidence["Serving /model/metrics and opening Model Operations view"]
     Outcomes["Serving ledger: completed, nonoverlapping forecast windows"] --> LocalFit["Offline replay candidate fit"]
     LocalFit --> Manifest["JSON artifact, manifest, data and feature fingerprints"]
     Manifest --> Gate["Serving release gate, later compatible holdout only"]
 ```
 
-Final counts use pickup time for the target and source sealing time for visibility. Each raw trip's dropoff and arrival must precede its bin's seal. Both pickup and dropoff coordinates are needed for the original filters. The replay adapter validates the seal chronology, deduplicates stable trip IDs and emits all 30 region counts, including zeros. The frozen aggregate predates the ledger and has no per-trip arrival record. [Data contract and reproduction](LOCAL_LIFECYCLE_RESULTS.md#reproduce-the-experiments)
+Final counts use pickup time for the target and source sealing time for visibility. Each raw trip's dropoff and arrival must be at or before its bin's seal. Both pickup and dropoff coordinates are needed for the original filters. The replay adapter validates the seal chronology, deduplicates stable trip IDs and emits all 30 region counts, including zeros. The frozen aggregate predates the ledger and has no per-trip arrival record. [Data contract and reproduction](LOCAL_LIFECYCLE_RESULTS.md#reproduce-the-experiments)
 
 | Path | Evidence |
 | --- | --- |
@@ -29,4 +33,4 @@ Final counts use pickup time for the target and source sealing time for visibili
 | Release engineering demonstration | Isolated synthetic labels exercise rejection, promotion and rollback in the real prediction routes. |
 | Historical promotion | Requires independent later labels compatible with the original coordinate-based target and source seals. |
 
-Fitted challengers link to the frozen model, geography and feature schema by SHA-256. The service validates the package on registration and when resolving the active pointer. The Vercel preview reads a versioned API recording and serves the frozen historical forecast path. [Experiment reports](LOCAL_LIFECYCLE_RESULTS.md) · [Replay training manifest](../reports/local_lifecycle/replay_training_manifest.json)
+Fitted challengers link to the frozen model, geography and feature schema by SHA-256. The service validates the package on registration and when resolving the active pointer. The Vercel preview opens on the sealed historical benchmark. Its separate synthetic release view reads the versioned replay recording. [Experiment reports](LOCAL_LIFECYCLE_RESULTS.md) · [Replay training manifest](../reports/local_lifecycle/replay_training_manifest.json)
