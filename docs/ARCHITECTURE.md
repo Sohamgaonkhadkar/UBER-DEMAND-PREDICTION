@@ -11,7 +11,8 @@ flowchart TB
     Panel --> Features["Ordered causal lags, rolling windows, time and calendar features"]
     Panel --> AsOf["Regional observations with event and availability times"]
     Seals["Feed arrival records and independent interval seals"] --> AsOf
-    AsOf --> Outcomes
+    AsOf --> Ledger["Local ledger issues as-of forecasts and scores delayed labels"]
+    Ledger --> Outcomes
     Features --> Folds["Chronological folds: March to April, March–April to May"]
     Folds --> Paths["Frozen-recipe v4 recursive forecasts on each evaluation fold"]
     Paths --> Comparisons["Paired median calibrations and direct residual booster"]
