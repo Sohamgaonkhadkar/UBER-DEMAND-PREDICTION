@@ -1,0 +1,29 @@
+---
+config:
+  htmlLabels: false
+  theme: base
+  fontFamily: Arial, sans-serif
+  themeCSS: |
+    .edgeLabel rect { opacity: 1 !important; }
+  deterministicIds: true
+  themeVariables:
+    fontFamily: Arial, sans-serif
+    fontSize: 16px
+    primaryColor: "#eef5ff"
+    primaryTextColor: "#162d46"
+    primaryBorderColor: "#5278a1"
+    lineColor: "#527da7"
+    edgeLabelBackground: "#f3f8ff"
+  flowchart:
+    htmlLabels: false
+    nodeSpacing: 20
+    rankSpacing: 26
+    curve: linear
+---
+flowchart TD
+  accTitle: Chronological training and held-out evaluation
+  Source["Regional quarter-hour counts"] --> Features["Ordered causal features"]
+  Features --> Dev["Train and select on<br/>chronological folds"]
+  Dev --> Freeze["Freeze v4 and<br/>the May cutoff"]
+  Freeze --> June["Score sealed June test"]
+  June --> Package["Versioned model<br/>and evidence"]

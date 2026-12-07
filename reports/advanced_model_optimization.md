@@ -33,7 +33,7 @@ The same-model comparison changes only whether subsequent demand features receiv
 
 Stable regional weekday/time shape was underused. Same-clock seasonal profiles helped; extra raw lags alone and a dense feature union did not. These observations support seasonal anchoring and reduced reliance on uncertain long recursive paths. They do not establish that weather, annual seasonality or all distribution shifts have been solved. One winter quarter cannot identify annual behavior.
 
-![Feedback drift diagnosis](<C:/Users/Soham/Documents/UBER DEMAND PREDICATION/reports/advanced_20261102/feedback_drift.png>)
+![Feedback drift diagnosis](advanced_20261102/feedback_drift.png)
 
 Numerical diagnostics by lead, region, hour, weekday/weekend, peak/night, volatility, week of March, DST regime and origin are saved as `advanced_20261102/diagnostics_by_*.csv`. All difficult origins remain in evaluation.
 
@@ -144,11 +144,11 @@ Primary WAPE = 100 × Σ|actual−prediction| / Σ|actual| across **all** select
 
 Primary 95% moving-block interval: [9.637%, 10.943%], 1,000 resamples, seed 42, blocks of three chronological origins (~39 hours), retaining entire region/lead trajectories. Non-overlapping paths still share weekly behavior and historical context; dependence longer than the block is a limitation. This estimates performance uncertainty, not probabilistic intervals for individual pickup predictions. **The point estimate remains above 10%; the target is not verified.**
 
-![April actual versus predicted](<C:/Users/Soham/Documents/UBER DEMAND PREDICATION/reports/advanced_20261102/heldout_actual_vs_predicted.png>)
+![April actual versus predicted](advanced_20261102/heldout_actual_vs_predicted.png)
 
-![Individual lead error](<C:/Users/Soham/Documents/UBER DEMAND PREDICATION/reports/advanced_20261102/heldout_error_by_lead.png>)
+![Individual lead error](advanced_20261102/heldout_error_by_lead.png)
 
-![Origin variation](<C:/Users/Soham/Documents/UBER DEMAND PREDICATION/reports/advanced_20261102/heldout_origin_variation.png>)
+![Origin variation](advanced_20261102/heldout_origin_variation.png)
 
 | Selected-model regime | WAPE % | MAE | Bias % |
 | --- | --- | --- | --- |

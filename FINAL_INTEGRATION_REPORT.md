@@ -1,5 +1,17 @@
 # UrbanFlow AI — Final Integration Report
 
+## Lifecycle integration
+
+Frozen v4 retains the historical champion role. The paired April–May development experiment covered 161,280 outcome points. The strongest challenger achieved a 0.0019 percentage-point gain with a paired 95% interval spanning zero. The sealed June benchmark conserved its 79,200 points and 11.6086% cumulative 12-hour WAPE. A compatible independent later holdout remains unavailable. [Research results](docs/LOCAL_LIFECYCLE_RESULTS.md)
+
+The reproducible replay fit uses 4,320 completed outcome points. The model manifest captures the training cutoff, environment, feature schema, data and artifact SHA-256, and in-sample scores. The availability fixture covers an in-flight trip, a later source seal and duplicate trip and label ingestion. The serving release recording covers both ordinary prediction routes and separate process restarts. [Training manifest](reports/local_lifecycle/replay_training_manifest.json) · [Serving HTTP evidence](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/main/docs/lifecycle-http-verification.json)
+
+The lifecycle research suite passed 120 tests. The serving repository maintains desktop and mobile screenshots of the June benchmark, the explicitly labelled synthetic release demo and the forecast pipeline. [Lifecycle release and screenshots](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/main/docs/LIFECYCLE_RELEASE.md)
+
+## Frozen integration record
+
+This report records the frozen-model integration. The lifecycle release includes chronological challenger experiments, replay-based training exports and the serving release workflow. [Current results](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Research architecture](docs/ARCHITECTURE.md)
+
 Verified on November 2, 2026. The finalized v4 artifact is integrated without retraining. The exact supplied cinematic ZIP supplies the frontend design. The application is a tested **historical 2016 forecasting platform**; it does not claim current live demand, weather, calibrated prediction bands or operational alerts.
 
 ## Final local organization

@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="urbanflow-research-challenger-evaluation" width="255" class="flowchart" viewBox="0 0 254.15625 425.3999938964844" role="graphics-document document" aria-roledescription="flowchart-v2" aria-labelledby="chart-title-urbanflow-research-challenger-evaluation" height="426" font-family="Arial, sans-serif">
+<title id="chart-title-urbanflow-research-challenger-evaluation">Paired champion and challenger evaluation</title>
+<style>#urbanflow-research-challenger-evaluation{font-family:Arial,sans-serif;font-size:16px;fill:#162d46;}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#urbanflow-research-challenger-evaluation .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#urbanflow-research-challenger-evaluation .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#urbanflow-research-challenger-evaluation .error-icon{fill:hsl(35.2941176471, 100%, 100%);}#urbanflow-research-challenger-evaluation .error-text{fill:#000000;stroke:#000000;}#urbanflow-research-challenger-evaluation .edge-thickness-normal{stroke-width:1px;}#urbanflow-research-challenger-evaluation .edge-thickness-thick{stroke-width:3.5px;}#urbanflow-research-challenger-evaluation .edge-pattern-solid{stroke-dasharray:0;}#urbanflow-research-challenger-evaluation .edge-thickness-invisible{stroke-width:0;fill:none;}#urbanflow-research-challenger-evaluation .edge-pattern-dashed{stroke-dasharray:3;}#urbanflow-research-challenger-evaluation .edge-pattern-dotted{stroke-dasharray:2;}#urbanflow-research-challenger-evaluation .marker{fill:#527da7;stroke:#527da7;}#urbanflow-research-challenger-evaluation .marker.cross{stroke:#527da7;}#urbanflow-research-challenger-evaluation svg{font-family:Arial,sans-serif;font-size:16px;}#urbanflow-research-challenger-evaluation p{margin:0;}#urbanflow-research-challenger-evaluation .label{font-family:Arial,sans-serif;color:#162d46;}#urbanflow-research-challenger-evaluation .cluster-label text{fill:#000000;}#urbanflow-research-challenger-evaluation .cluster-label span{color:#000000;}#urbanflow-research-challenger-evaluation .cluster-label span p{background-color:transparent;}#urbanflow-research-challenger-evaluation .label text,#urbanflow-research-challenger-evaluation span{fill:#162d46;color:#162d46;}#urbanflow-research-challenger-evaluation .node rect,#urbanflow-research-challenger-evaluation .node circle,#urbanflow-research-challenger-evaluation .node ellipse,#urbanflow-research-challenger-evaluation .node polygon,#urbanflow-research-challenger-evaluation .node path{fill:#eef5ff;stroke:#5278a1;stroke-width:1px;}#urbanflow-research-challenger-evaluation .rough-node .label text,#urbanflow-research-challenger-evaluation .node .label text,#urbanflow-research-challenger-evaluation .image-shape .label,#urbanflow-research-challenger-evaluation .icon-shape .label{text-anchor:middle;}#urbanflow-research-challenger-evaluation .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#urbanflow-research-challenger-evaluation .rough-node .label,#urbanflow-research-challenger-evaluation .node .label,#urbanflow-research-challenger-evaluation .image-shape .label,#urbanflow-research-challenger-evaluation .icon-shape .label{text-align:center;}#urbanflow-research-challenger-evaluation .node.clickable{cursor:pointer;}#urbanflow-research-challenger-evaluation .root .anchor path{fill:#527da7!important;stroke-width:0;stroke:#527da7;}#urbanflow-research-challenger-evaluation .arrowheadPath{fill:#0b0b0b;}#urbanflow-research-challenger-evaluation .edgePath .path{stroke:#527da7;stroke-width:2.0px;}#urbanflow-research-challenger-evaluation .flowchart-link{stroke:#527da7;fill:none;}#urbanflow-research-challenger-evaluation .edgeLabel{background-color:#f3f8ff;text-align:center;}#urbanflow-research-challenger-evaluation .edgeLabel p{background-color:#f3f8ff;}#urbanflow-research-challenger-evaluation .edgeLabel rect{opacity:0.5;background-color:#f3f8ff;fill:#f3f8ff;}#urbanflow-research-challenger-evaluation .labelBkg{background-color:rgba(243, 248, 255, 0.5);}#urbanflow-research-challenger-evaluation .cluster rect{fill:hsl(35.2941176471, 100%, 100%);stroke:hsl(35.2941176471, 60%, 90%);stroke-width:1px;}#urbanflow-research-challenger-evaluation .cluster text{fill:#000000;}#urbanflow-research-challenger-evaluation .cluster span{color:#000000;}#urbanflow-research-challenger-evaluation div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:Arial,sans-serif;font-size:12px;background:hsl(35.2941176471, 100%, 100%);border:1px solid hsl(35.2941176471, 60%, 90%);border-radius:2px;pointer-events:none;z-index:100;}#urbanflow-research-challenger-evaluation .flowchartTitleText{text-anchor:middle;font-size:18px;fill:#162d46;}#urbanflow-research-challenger-evaluation rect.text{fill:none;stroke-width:0;}#urbanflow-research-challenger-evaluation .icon-shape,#urbanflow-research-challenger-evaluation .image-shape{background-color:#f3f8ff;text-align:center;}#urbanflow-research-challenger-evaluation .icon-shape p,#urbanflow-research-challenger-evaluation .image-shape p{background-color:#f3f8ff;padding:2px;}#urbanflow-research-challenger-evaluation .icon-shape rect,#urbanflow-research-challenger-evaluation .image-shape rect{opacity:0.5;background-color:#f3f8ff;fill:#f3f8ff;}#urbanflow-research-challenger-evaluation .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#urbanflow-research-challenger-evaluation .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#urbanflow-research-challenger-evaluation .edgeLabel rect{opacity:1!important;}#urbanflow-research-challenger-evaluation :root{--mermaid-font-family:Arial,sans-serif;}</style>
+<g>
+<marker id="urbanflow-research-challenger-evaluation_flowchart-v2-pointEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 0 L 10 5 L 0 10 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+</marker>
+<marker id="urbanflow-research-challenger-evaluation_flowchart-v2-pointStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="4.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="8" markerHeight="8" orient="auto">
+<path d="M 0 5 L 10 10 L 10 0 z" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+</marker>
+<marker id="urbanflow-research-challenger-evaluation_flowchart-v2-circleEnd" class="marker flowchart-v2" viewBox="0 0 10 10" refX="11" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+</marker>
+<marker id="urbanflow-research-challenger-evaluation_flowchart-v2-circleStart" class="marker flowchart-v2" viewBox="0 0 10 10" refX="-1" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<circle cx="5" cy="5" r="5" class="arrowMarkerPath" style="stroke-width: 1; stroke-dasharray: 1, 0;"/>
+</marker>
+<marker id="urbanflow-research-challenger-evaluation_flowchart-v2-crossEnd" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="12" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/>
+</marker>
+<marker id="urbanflow-research-challenger-evaluation_flowchart-v2-crossStart" class="marker cross flowchart-v2" viewBox="0 0 11 11" refX="-1" refY="5.2" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto">
+<path d="M 1,1 l 9,9 M 10,1 l -9,9" class="arrowMarkerPath" style="stroke-width: 2; stroke-dasharray: 1, 0;"/>
+</marker>
+<g class="root">
+<g class="clusters"/>
+<g class="edgePaths">
+<path d="M127.078,72.6L127.078,85.6L127.078,94.6" id="L_Folds_Pair_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_Folds_Pair_0" data-points="W3sieCI6MTI3LjA3ODEyNSwieSI6NzIuNTk5OTk4NDc0MTIxMX0seyJ4IjoxMjcuMDc4MTI1LCJ5Ijo4NS41OTk5OTg0NzQxMjExfSx7IngiOjEyNy4wNzgxMjUsInkiOjk4LjU5OTk5ODQ3NDEyMTF9XQ==" marker-end="url(#urbanflow-research-challenger-evaluation_flowchart-v2-pointEnd)"/>
+<path d="M127.078,163.2L127.078,176.2L127.078,185.2" id="L_Pair_Compare_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_Pair_Compare_0" data-points="W3sieCI6MTI3LjA3ODEyNSwieSI6MTYzLjE5OTk5Njk0ODI0MjJ9LHsieCI6MTI3LjA3ODEyNSwieSI6MTc2LjE5OTk5Njk0ODI0MjJ9LHsieCI6MTI3LjA3ODEyNSwieSI6MTg5LjE5OTk5Njk0ODI0MjJ9XQ==" marker-end="url(#urbanflow-research-challenger-evaluation_flowchart-v2-pointEnd)"/>
+<path d="M127.078,253.8L127.078,266.8L127.078,275.8" id="L_Compare_Holdout_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_Compare_Holdout_0" data-points="W3sieCI6MTI3LjA3ODEyNSwieSI6MjUzLjc5OTk5NTQyMjM2MzI4fSx7IngiOjEyNy4wNzgxMjUsInkiOjI2Ni43OTk5OTU0MjIzNjMzfSx7IngiOjEyNy4wNzgxMjUsInkiOjI3OS43OTk5OTU0MjIzNjMzfV0=" marker-end="url(#urbanflow-research-challenger-evaluation_flowchart-v2-pointEnd)"/>
+<path d="M127.078,344.4L127.078,357.4L127.078,366.4" id="L_Holdout_Gate_0" class="edge-thickness-normal edge-pattern-solid edge-thickness-normal edge-pattern-solid flowchart-link" style=";" data-edge="true" data-et="edge" data-id="L_Holdout_Gate_0" data-points="W3sieCI6MTI3LjA3ODEyNSwieSI6MzQ0LjM5OTk5Mzg5NjQ4NDR9LHsieCI6MTI3LjA3ODEyNSwieSI6MzU3LjM5OTk5Mzg5NjQ4NDR9LHsieCI6MTI3LjA3ODEyNSwieSI6MzcwLjM5OTk5Mzg5NjQ4NDR9XQ==" marker-end="url(#urbanflow-research-challenger-evaluation_flowchart-v2-pointEnd)"/>
+</g>
+<g class="edgeLabels">
+<g>
+<rect class="background" style="stroke: none"/>
+</g>
+<g>
+<rect class="background" style="stroke: none"/>
+</g>
+<g>
+<rect class="background" style="stroke: none"/>
+</g>
+<g>
+<rect class="background" style="stroke: none"/>
+</g>
+<g class="edgeLabel">
+<g class="label" data-id="L_Folds_Pair_0" transform="translate(0, 0)">
+<text y="-10.1">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"/>
+</text>
+</g>
+</g>
+<g class="edgeLabel">
+<g class="label" data-id="L_Pair_Compare_0" transform="translate(0, 0)">
+<text y="-10.1">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"/>
+</text>
+</g>
+</g>
+<g class="edgeLabel">
+<g class="label" data-id="L_Compare_Holdout_0" transform="translate(0, 0)">
+<text y="-10.1">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"/>
+</text>
+</g>
+</g>
+<g class="edgeLabel">
+<g class="label" data-id="L_Holdout_Gate_0" transform="translate(0, 0)">
+<text y="-10.1">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em"/>
+</text>
+</g>
+</g>
+</g>
+<g class="nodes">
+<g class="node default" id="flowchart-Folds-0" transform="translate(127.078125, 40.29999923706055)">
+<rect class="basic label-container" style="" x="-86.9296875" y="-32.29999923706055" width="173.859375" height="64.5999984741211"/>
+<g class="label" style="" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background" style="stroke: none"/>
+<text y="-10.1" style="">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Earlier-fold</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> fit</tspan>
+</tspan>
+<tspan class="text-outer-tspan" x="0" y="1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">and</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> later</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> origins</tspan>
+</tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default" id="flowchart-Pair-1" transform="translate(127.078125, 130.89999771118164)">
+<rect class="basic label-container" style="" x="-102.4921875" y="-32.29999923706055" width="204.984375" height="64.5999984741211"/>
+<g class="label" style="" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background" style="stroke: none"/>
+<text y="-10.1" style="">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Align</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> incumbent</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> and</tspan>
+</tspan>
+<tspan class="text-outer-tspan" x="0" y="1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">candidate</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> forecasts</tspan>
+</tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default" id="flowchart-Compare-3" transform="translate(127.078125, 221.49999618530273)">
+<rect class="basic label-container" style="" x="-119.078125" y="-32.29999923706055" width="238.15625" height="64.5999984741211"/>
+<g class="label" style="" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background" style="stroke: none"/>
+<text y="-10.1" style="">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Compare</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> WAPE,</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> regions</tspan>
+</tspan>
+<tspan class="text-outer-tspan" x="0" y="1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">and</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> paired</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> interval</tspan>
+</tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default" id="flowchart-Holdout-5" transform="translate(127.078125, 312.0999946594238)">
+<rect class="basic label-container" style="" x="-109.01171875" y="-32.29999923706055" width="218.0234375" height="64.5999984741211"/>
+<g class="label" style="" transform="translate(0, -17.299999237060547)">
+<rect/>
+<g>
+<rect class="background" style="stroke: none"/>
+<text y="-10.1" style="">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Separate</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> independent</tspan>
+</tspan>
+<tspan class="text-outer-tspan" x="0" y="1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">later</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> holdout</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> required</tspan>
+</tspan>
+</text>
+</g>
+</g>
+</g>
+<g class="node default" id="flowchart-Gate-7" transform="translate(127.078125, 393.8999938964844)">
+<rect class="basic label-container" style="" x="-103.4296875" y="-23.5" width="206.859375" height="47"/>
+<g class="label" style="" transform="translate(0, -8.5)">
+<rect/>
+<g>
+<rect class="background" style="stroke: none"/>
+<text y="-10.1" style="">
+<tspan class="text-outer-tspan" x="0" y="-0.1em" dy="1.1em">
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal">Serving</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> release</tspan>
+<tspan font-style="normal" class="text-inner-tspan" font-weight="normal"> gate</tspan>
+</tspan>
+</text>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

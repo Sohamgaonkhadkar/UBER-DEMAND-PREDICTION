@@ -1,5 +1,7 @@
 # Research-driven forecasting v4 (local only)
 
+The lifecycle workflow audits this frozen benchmark and packages challenger fits for a serving-side gate. Frozen v4 remains the active historical release pending compatible independent evidence. [Current research architecture](../../../docs/ARCHITECTURE.md) · [Lifecycle results](../../../docs/LOCAL_LIFECYCLE_RESULTS.md)
+
 New code and tests are isolated here. Data/models/tracking are under
 `artifacts/v4_20261102`; diagnostic evidence is under `reports/v4_20261102`.
 Earlier packages, checkpoints, reports, default backend and frontend remain

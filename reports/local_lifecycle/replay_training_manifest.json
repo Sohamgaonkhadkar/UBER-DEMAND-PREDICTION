@@ -1,0 +1,112 @@
+{
+  "model_id": "replay_calibration_fe15c53f52f9072b",
+  "artifact": "replay-candidate.json",
+  "file_sha256": "cf76529a32b993f4cae9e6b335ff375c729c87097f34695b2247fe7e972d85c1",
+  "artifact_sha256": "b19892fa6cb86803d6a9a1df669042087cc1303e2a3ae0c868afa857b0491907",
+  "scope": "historical",
+  "type": "v4_additive",
+  "contract": {
+    "version": 1,
+    "target": "retained_completed_yellow_taxi_pickups_fixed_kmeans_30",
+    "timezone": "America/New_York",
+    "regions": 30,
+    "horizon": 48,
+    "step_minutes": 15,
+    "base_sha256": "7b96eaf0f9c9bec866e29677f9df9cb7647a99619c1c4589c35632a8f845c2c4",
+    "geography_sha256": "863eb156b6354058ad0cc7c066c7b59c628d5da7fc705780b760ef0322e5647c",
+    "feature_schema_sha256": "ae442d4b821c682039053dd16d3ca130ef351aea189337484b6da86cbf690943"
+  },
+  "run": {
+    "code_revision": "da1d956e56aff493fb2817c497cd03549f9b1de1",
+    "implementation_sha256": "c87957688032a928603d6ca58daa3f7ce0cafa57cf51d1c2ab859665d8e90374",
+    "data_fingerprint": "52999001591c92fc9647cddc53a3a68cf554615ab9b5fcc66c70ce7db5367adf",
+    "fit_end_exclusive": "2016-06-05T06:00:00+00:00",
+    "split": {
+      "first": "2016-06-03T16:00:00+00:00",
+      "last": "2016-06-04T18:00:00+00:00",
+      "origins": 3,
+      "latest_label_availability": "2016-06-05T06:00:00+00:00"
+    },
+    "environment": {
+      "python": "3.12.14",
+      "numpy": "2.3.5",
+      "pandas": "3.1.0"
+    },
+    "feature_schema": [
+      "region",
+      "slot_of_day",
+      "day_of_week",
+      "weekend",
+      "tod_sin",
+      "tod_cos",
+      "dow_sin",
+      "dow_cos",
+      "lead",
+      "lag_1",
+      "lag_2",
+      "lag_3",
+      "lag_4",
+      "lag_8",
+      "lag_12",
+      "lag_24",
+      "lag_48",
+      "lag_96",
+      "lag_192",
+      "lag_288",
+      "lag_672",
+      "lag_1344",
+      "mean_4",
+      "std_4",
+      "mean_24",
+      "std_24",
+      "mean_96",
+      "std_96",
+      "mean_672",
+      "std_672",
+      "ewma",
+      "clock_day_1",
+      "profile_1",
+      "clock_fallback",
+      "clock_day_7",
+      "profile_7",
+      "clock_day_14",
+      "profile_14",
+      "seasonal_anchor",
+      "week_profile_mean",
+      "recent_week_ratio",
+      "recent_day_ratio",
+      "public_holiday",
+      "holiday_adjacent",
+      "peak_hour",
+      "night"
+    ],
+    "configuration": {
+      "lead_groups": [
+        1,
+        4,
+        12,
+        24,
+        48
+      ],
+      "shrinkage": 0.5
+    },
+    "metrics": {
+      "scope": "in_sample_training_only",
+      "v4": {
+        "points": 4320,
+        "volume": 643987.0,
+        "mae": 17.08786825150177,
+        "wape": 11.462900780060414,
+        "bias": 1.591492655294799
+      },
+      "candidate": {
+        "points": 4320,
+        "volume": 643987.0,
+        "mae": 15.908615876023884,
+        "wape": 10.671833528382278,
+        "bias": 0.3143813386886949
+      }
+    },
+    "run_id": "fe15c53f52f9072b"
+  }
+}
