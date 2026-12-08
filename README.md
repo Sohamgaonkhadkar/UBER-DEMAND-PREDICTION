@@ -4,6 +4,12 @@ UrbanFlow predicts retained NYC Yellow Taxi pickups across 30 fitted regions in 
 
 [Research architecture](docs/ARCHITECTURE.md) · [Experiments and replay results](docs/LOCAL_LIFECYCLE_RESULTS.md) · [Serving system](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/tree/main) · [Local replay and release runbook](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/main/docs/LOCAL_LIFECYCLE.md)
 
+## UrbanFlow 2.0 review
+
+The modern research family models official Yellow Taxi zones separately from the frozen 2016 benchmark. The final distance-aware candidate remains experimental. The independent evaluation reserves November 2026 through January 2027 and requires reviewed evidence before promotion.
+
+[Modern experiments and freeze](experiments/modern_forecasting/distance/README.md) · [Versioning and evaluation](docs/URBANFLOW_2_REVIEW.md) · [Application screenshots and release checklist](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/urbanflow-2-review/docs/URBANFLOW_2_REVIEW.md)
+
 ## Data processing and spatial clustering
 
 The dense January–June 2016 panel contains 66,874,467 retained trips in 524,040 region/quarter-hour rows. Each contribution is a completed trip, assigned by pickup time. Both trip endpoints must pass geographic filters. Fare and distance must also satisfy the research protocol. June comes from NYC Open Data `uacg-pexx`. Trip completion and feed delivery determine when an operational count can be available.

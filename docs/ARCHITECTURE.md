@@ -2,6 +2,14 @@
 
 UrbanFlow forecasts retained completed NYC Yellow Taxi pickups for 30 fitted regions at quarter-hour resolution, up to 12 hours out. The research repository owns feature generation, fitting, evaluation and artifact packaging. The serving repository owns immutable forecast issuance, outcome processing, model decisions and visualization. [Serving architecture](https://github.com/Sohamgaonkhadkar/UrbanFlow-AI-Spatiotemporal-Demand-Forecasting-Platform/blob/main/docs/ARCHITECTURE.md)
 
+## Modern TLC forecasting and independent review
+
+The modern family uses official pickup zones and publication-aware profile snapshots. Offline development learns distance and borough routing while an immutable manifest pins its coefficients, code, geography and evidence. The three reserved months require independent evaluation before promotion. A separate scheduled collector sends approved-scope monthly versions to the serving archive and skips the reserved inputs.
+
+![As-of development snapshots train distance routes before the modern candidate is frozen for independent review.](diagrams/modern-evidence.svg)
+
+[Editable Graphviz diagram](diagrams/modern-evidence.dot) · [Modern reproducibility and versioning](URBANFLOW_2_REVIEW.md)
+
 ## Data preparation
 
 Completed trips need stable trip IDs and pickup and dropoff coordinates. The adapter applies coordinate, fare, and distance filters, deduplicates each source trip, and assigns pickups with the frozen scaler and nearest of 30 MiniBatch K-means centers. Dense counts include genuine zeros.

@@ -1,0 +1,11 @@
+digraph ModernEvidence {
+  graph [rankdir=TB, bgcolor="transparent", pad=".10", nodesep=".18", ranksep=".32", fontname="Arial"];
+  node [shape=box, style="rounded,filled", fillcolor="#182332", color="#668abc", fontcolor="#f0f5fb", fontname="Arial", fontsize=15, width=3.45, margin=".22,.14"];
+  edge [color="#5a84b5", penwidth=1.8, arrowsize=.75];
+  development [label="Released Yellow Taxi files\nAs-of development cutoffs"];
+  routing [label="Rolling and fixed vintages\nSelect borough and lead routes"];
+  frozen [label="Freeze policy and inputs\nPin code and geography"];
+  reserved [label="Reserved independent months\nNovember 2026 to January 2027"];
+  gate [label="Paired WAPE and borough checks\nIndependent review required"];
+  development -> routing -> frozen -> reserved -> gate;
+}
