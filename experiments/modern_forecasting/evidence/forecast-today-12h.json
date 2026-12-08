@@ -1,0 +1,210 @@
+{
+  "mode": "modern_yellow_taxi_research",
+  "model": "prior_year_profile",
+  "benchmark_selection_sha256": "c375df301db412b777b66240890e7d59b01d70a718d9ebcf9b6176bfced8cda4",
+  "source_manifest_sha256": "de8ad75adf69cbfd25959f9281a838a4a4bc9e57a527f3d2d8a38dc0911f1d9b",
+  "artifact_sha256": null,
+  "location_id": 132,
+  "zone": "JFK Airport",
+  "issued_at": "2026-12-08T06:48:00-05:00",
+  "latest_eligible_trip_month": "2026-10",
+  "availability_mode": "verified_download_snapshot",
+  "earliest_future_start_local": "2026-12-08T07:00:00-05:00",
+  "maximum_start_date_local": "2027-06-08",
+  "weather_used": false,
+  "prediction_intervals_available": false,
+  "steps": [
+    {
+      "valid_at": "2026-12-08T12:00:00-05:00",
+      "expected_yellow_taxi_pickups": 47.2
+    },
+    {
+      "valid_at": "2026-12-08T12:15:00-05:00",
+      "expected_yellow_taxi_pickups": 49.8
+    },
+    {
+      "valid_at": "2026-12-08T12:30:00-05:00",
+      "expected_yellow_taxi_pickups": 53.6
+    },
+    {
+      "valid_at": "2026-12-08T12:45:00-05:00",
+      "expected_yellow_taxi_pickups": 52.8
+    },
+    {
+      "valid_at": "2026-12-08T13:00:00-05:00",
+      "expected_yellow_taxi_pickups": 51.8
+    },
+    {
+      "valid_at": "2026-12-08T13:15:00-05:00",
+      "expected_yellow_taxi_pickups": 50.4
+    },
+    {
+      "valid_at": "2026-12-08T13:30:00-05:00",
+      "expected_yellow_taxi_pickups": 54.0
+    },
+    {
+      "valid_at": "2026-12-08T13:45:00-05:00",
+      "expected_yellow_taxi_pickups": 63.4
+    },
+    {
+      "valid_at": "2026-12-08T14:00:00-05:00",
+      "expected_yellow_taxi_pickups": 69.4
+    },
+    {
+      "valid_at": "2026-12-08T14:15:00-05:00",
+      "expected_yellow_taxi_pickups": 70.2
+    },
+    {
+      "valid_at": "2026-12-08T14:30:00-05:00",
+      "expected_yellow_taxi_pickups": 80.8
+    },
+    {
+      "valid_at": "2026-12-08T14:45:00-05:00",
+      "expected_yellow_taxi_pickups": 77.2
+    },
+    {
+      "valid_at": "2026-12-08T15:00:00-05:00",
+      "expected_yellow_taxi_pickups": 94.4
+    },
+    {
+      "valid_at": "2026-12-08T15:15:00-05:00",
+      "expected_yellow_taxi_pickups": 95.0
+    },
+    {
+      "valid_at": "2026-12-08T15:30:00-05:00",
+      "expected_yellow_taxi_pickups": 94.8
+    },
+    {
+      "valid_at": "2026-12-08T15:45:00-05:00",
+      "expected_yellow_taxi_pickups": 102.6
+    },
+    {
+      "valid_at": "2026-12-08T16:00:00-05:00",
+      "expected_yellow_taxi_pickups": 111.4
+    },
+    {
+      "valid_at": "2026-12-08T16:15:00-05:00",
+      "expected_yellow_taxi_pickups": 105.0
+    },
+    {
+      "valid_at": "2026-12-08T16:30:00-05:00",
+      "expected_yellow_taxi_pickups": 101.8
+    },
+    {
+      "valid_at": "2026-12-08T16:45:00-05:00",
+      "expected_yellow_taxi_pickups": 97.4
+    },
+    {
+      "valid_at": "2026-12-08T17:00:00-05:00",
+      "expected_yellow_taxi_pickups": 100.8
+    },
+    {
+      "valid_at": "2026-12-08T17:15:00-05:00",
+      "expected_yellow_taxi_pickups": 87.2
+    },
+    {
+      "valid_at": "2026-12-08T17:30:00-05:00",
+      "expected_yellow_taxi_pickups": 76.2
+    },
+    {
+      "valid_at": "2026-12-08T17:45:00-05:00",
+      "expected_yellow_taxi_pickups": 73.8
+    },
+    {
+      "valid_at": "2026-12-08T18:00:00-05:00",
+      "expected_yellow_taxi_pickups": 64.8
+    },
+    {
+      "valid_at": "2026-12-08T18:15:00-05:00",
+      "expected_yellow_taxi_pickups": 79.2
+    },
+    {
+      "valid_at": "2026-12-08T18:30:00-05:00",
+      "expected_yellow_taxi_pickups": 76.2
+    },
+    {
+      "valid_at": "2026-12-08T18:45:00-05:00",
+      "expected_yellow_taxi_pickups": 74.0
+    },
+    {
+      "valid_at": "2026-12-08T19:00:00-05:00",
+      "expected_yellow_taxi_pickups": 86.0
+    },
+    {
+      "valid_at": "2026-12-08T19:15:00-05:00",
+      "expected_yellow_taxi_pickups": 98.0
+    },
+    {
+      "valid_at": "2026-12-08T19:30:00-05:00",
+      "expected_yellow_taxi_pickups": 93.6
+    },
+    {
+      "valid_at": "2026-12-08T19:45:00-05:00",
+      "expected_yellow_taxi_pickups": 91.0
+    },
+    {
+      "valid_at": "2026-12-08T20:00:00-05:00",
+      "expected_yellow_taxi_pickups": 78.4
+    },
+    {
+      "valid_at": "2026-12-08T20:15:00-05:00",
+      "expected_yellow_taxi_pickups": 97.6
+    },
+    {
+      "valid_at": "2026-12-08T20:30:00-05:00",
+      "expected_yellow_taxi_pickups": 100.8
+    },
+    {
+      "valid_at": "2026-12-08T20:45:00-05:00",
+      "expected_yellow_taxi_pickups": 90.4
+    },
+    {
+      "valid_at": "2026-12-08T21:00:00-05:00",
+      "expected_yellow_taxi_pickups": 94.8
+    },
+    {
+      "valid_at": "2026-12-08T21:15:00-05:00",
+      "expected_yellow_taxi_pickups": 101.6
+    },
+    {
+      "valid_at": "2026-12-08T21:30:00-05:00",
+      "expected_yellow_taxi_pickups": 82.8
+    },
+    {
+      "valid_at": "2026-12-08T21:45:00-05:00",
+      "expected_yellow_taxi_pickups": 86.6
+    },
+    {
+      "valid_at": "2026-12-08T22:00:00-05:00",
+      "expected_yellow_taxi_pickups": 99.2
+    },
+    {
+      "valid_at": "2026-12-08T22:15:00-05:00",
+      "expected_yellow_taxi_pickups": 89.8
+    },
+    {
+      "valid_at": "2026-12-08T22:30:00-05:00",
+      "expected_yellow_taxi_pickups": 76.2
+    },
+    {
+      "valid_at": "2026-12-08T22:45:00-05:00",
+      "expected_yellow_taxi_pickups": 78.6
+    },
+    {
+      "valid_at": "2026-12-08T23:00:00-05:00",
+      "expected_yellow_taxi_pickups": 87.2
+    },
+    {
+      "valid_at": "2026-12-08T23:15:00-05:00",
+      "expected_yellow_taxi_pickups": 88.8
+    },
+    {
+      "valid_at": "2026-12-08T23:30:00-05:00",
+      "expected_yellow_taxi_pickups": 76.2
+    },
+    {
+      "valid_at": "2026-12-08T23:45:00-05:00",
+      "expected_yellow_taxi_pickups": 70.2
+    }
+  ]
+}

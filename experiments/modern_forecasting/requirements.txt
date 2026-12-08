@@ -1,0 +1,9 @@
+holidays==0.107
+joblib==1.6.0
+lightgbm==4.7.0
+numpy==2.3.5
+pandas==3.1.0
+pyarrow==23.0.1
+pytest==9.2.0
+scikit-learn==1.9.1
+xgboost==3.4.1

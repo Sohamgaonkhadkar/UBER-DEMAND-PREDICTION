@@ -1,0 +1,70 @@
+{
+  "purpose": "Reachability and vintage checks; no weather model was fitted or scored.",
+  "nws": {
+    "point_url": "https://api.weather.gov/points/40.72,-74.00",
+    "forecast_url": "https://api.weather.gov/gridpoints/OKX/33,42/forecast/hourly",
+    "grid": "OKX",
+    "generated_at": "2026-12-08T11:38:02+00:00",
+    "updated_at": "2026-12-08T07:55:05+00:00",
+    "first_valid_at": "2026-12-08T06:00:00-05:00",
+    "last_valid_at": "2026-12-14T18:00:00-05:00",
+    "observation_url": "https://api.weather.gov/stations/KLGA/observations/latest",
+    "observed_at": "2026-12-08T11:05:00+00:00",
+    "temperature": {
+      "unitCode": "wmoUnit:degC",
+      "value": 6,
+      "qualityControl": "V"
+    }
+  },
+  "hrrr": [
+    {
+      "date": "20240115",
+      "init_utc": "20240115T1200Z",
+      "lead_hours": 6,
+      "index_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20240115/conus/hrrr.t12z.wrfsfcf06.grib2.idx",
+      "index_last_modified": "Mon, 15 Jan 2024 12:59:08 GMT",
+      "selected_messages": [
+        "9:3629919:d=2024011512:GUST:surface:6 hour fcst:",
+        "71:45617209:d=2024011512:TMP:2 m above ground:6 hour fcst:",
+        "84:61069901:d=2024011512:APCP:surface:0-6 hour acc fcst:"
+      ]
+    },
+    {
+      "date": "20250715",
+      "init_utc": "20250715T1200Z",
+      "lead_hours": 6,
+      "index_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20250715/conus/hrrr.t12z.wrfsfcf06.grib2.idx",
+      "index_last_modified": "Tue, 15 Jul 2025 12:58:47 GMT",
+      "selected_messages": [
+        "9:3913478:d=2025071512:GUST:surface:6 hour fcst:",
+        "71:44940879:d=2025071512:TMP:2 m above ground:6 hour fcst:",
+        "84:61251522:d=2025071512:APCP:surface:0-6 hour acc fcst:"
+      ]
+    },
+    {
+      "date": "20260501",
+      "init_utc": "20260501T1200Z",
+      "lead_hours": 6,
+      "index_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20260501/conus/hrrr.t12z.wrfsfcf06.grib2.idx",
+      "index_last_modified": "Fri, 01 May 2026 12:59:02 GMT",
+      "selected_messages": [
+        "9:4238350:d=2026050112:GUST:surface:6 hour fcst:",
+        "71:45282105:d=2026050112:TMP:2 m above ground:6 hour fcst:",
+        "84:61101067:d=2026050112:APCP:surface:0-6 hour acc fcst:"
+      ]
+    },
+    {
+      "date": "20261015",
+      "init_utc": "20261015T1200Z",
+      "lead_hours": 6,
+      "index_url": "https://noaa-hrrr-bdp-pds.s3.amazonaws.com/hrrr.20261015/conus/hrrr.t12z.wrfsfcf06.grib2.idx",
+      "index_last_modified": "Thu, 15 Oct 2026 12:59:00 GMT",
+      "selected_messages": [
+        "9:3590094:d=2026101512:GUST:surface:6 hour fcst:",
+        "71:43840314:d=2026101512:TMP:2 m above ground:6 hour fcst:",
+        "84:59826315:d=2026101512:APCP:surface:0-6 hour acc fcst:"
+      ],
+      "grib_last_modified": "Thu, 15 Oct 2026 12:58:55 GMT"
+    }
+  ]
+}

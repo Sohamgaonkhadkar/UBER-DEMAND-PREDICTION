@@ -1,0 +1,50 @@
+{
+  "mode": "modern_yellow_taxi_research",
+  "model": "prior_year_profile",
+  "benchmark_selection_sha256": "c375df301db412b777b66240890e7d59b01d70a718d9ebcf9b6176bfced8cda4",
+  "source_manifest_sha256": "de8ad75adf69cbfd25959f9281a838a4a4bc9e57a527f3d2d8a38dc0911f1d9b",
+  "artifact_sha256": null,
+  "location_id": 132,
+  "zone": "JFK Airport",
+  "issued_at": "2026-08-01T00:00:00-04:00",
+  "latest_eligible_trip_month": "2026-05",
+  "availability_mode": "conservative_publication_schedule",
+  "earliest_future_start_local": "2026-08-01T00:00:00-04:00",
+  "maximum_start_date_local": "2027-02-01",
+  "weather_used": false,
+  "prediction_intervals_available": false,
+  "steps": [
+    {
+      "valid_at": "2026-11-01T01:30:00-04:00",
+      "expected_yellow_taxi_pickups": 25.0
+    },
+    {
+      "valid_at": "2026-11-01T01:45:00-04:00",
+      "expected_yellow_taxi_pickups": 20.25
+    },
+    {
+      "valid_at": "2026-11-01T01:00:00-05:00",
+      "expected_yellow_taxi_pickups": 49.25
+    },
+    {
+      "valid_at": "2026-11-01T01:15:00-05:00",
+      "expected_yellow_taxi_pickups": 49.75
+    },
+    {
+      "valid_at": "2026-11-01T01:30:00-05:00",
+      "expected_yellow_taxi_pickups": 25.0
+    },
+    {
+      "valid_at": "2026-11-01T01:45:00-05:00",
+      "expected_yellow_taxi_pickups": 20.25
+    },
+    {
+      "valid_at": "2026-11-01T02:00:00-05:00",
+      "expected_yellow_taxi_pickups": 17.0
+    },
+    {
+      "valid_at": "2026-11-01T02:15:00-05:00",
+      "expected_yellow_taxi_pickups": 4.75
+    }
+  ]
+}
