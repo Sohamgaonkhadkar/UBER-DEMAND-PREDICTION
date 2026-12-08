@@ -1,0 +1,14 @@
+{
+  "version": "modern-distance-v1",
+  "development_months": ["2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"],
+  "reserved_months": ["2026-11", "2026-12", "2027-01"],
+  "parameter_vintages": ["2025-11-01", "2026-02-01", "2026-05-01", "2026-08-01", "2026-11-01"],
+  "target_grid": "New York dates 1–28 with 12-hour paths starting at midnight and noon. Exclude DST transition dates.",
+  "issuance": "The requested start minus its named calendar distance. Same-day uses the same instant as the requested start. Rolling features use the first local midnight of the issue month. Fixed features and parameters use the first such cutoff across each lead cohort.",
+  "training": "Fit nonnegative convex seasonal weights by borough and forecast-start cohort on six stratified quarter-hour samples per eligible target day, February 2025 onward. Hold out the two newest eligible months for bias correction.",
+  "bias": "Apply a borough-rate multiplier estimated from earlier eligible calibration labels, with a prior worth 300 pickups toward the corresponding city multiplier, which is itself shrunk toward one with 3000 pickups. Clip borough multipliers to [0.65, 1.20].",
+  "selection": "For each distance, resolution and borough, consider adaptive methods only if zone or region WAPE improves on rolling data, fixed local WAPE rises by at most 0.20 points, and borough-total WAPE and MAE remain within +2 points and +5% in both designs. Minimize mean rolling and fixed WAPE among qualifying methods, including the baseline. For six months, retain the prior-year profile based on the preceding study.",
+  "serving": "Serve zone forecasts and aggregate those same values to regions, boroughs and city. Direct 30-region results are independent research evidence.",
+  "fresh_gate": {"relative_rolling_wape_gain_min": 0.05, "rolling_paired_gain_lower_pp_gt": 0, "max_borough_wape_increase_pp": 2, "max_borough_relative_mae_increase": 0.05},
+  "uncertainty": "Use paired 7-day block bootstrap intervals for development comparisons only. The experimental serving artifact contains point forecasts."
+}
