@@ -1,0 +1,806 @@
+{
+  "source_url": "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zones.zip",
+  "source_sha256": "f6d711917bb4340f8f644d5366c51665489eb2d426dd1a4a55677721ae5adf17",
+  "method": "Borough-constrained Ward linkage on official shape centroids and shared borders; nearest same-borough connection for islands.",
+  "coordinates": "NAD83 New York Long Island State Plane, feet",
+  "non_border_connections": [
+    [
+      46,
+      184
+    ],
+    [
+      199,
+      168
+    ],
+    [
+      103,
+      12
+    ],
+    [
+      104,
+      13
+    ],
+    [
+      105,
+      88
+    ],
+    [
+      153,
+      128
+    ],
+    [
+      202,
+      262
+    ],
+    [
+      86,
+      2
+    ]
+  ],
+  "regions": [
+    {
+      "region": 1,
+      "borough": "Bronx",
+      "zones": [
+        3,
+        32,
+        58,
+        182,
+        183,
+        185,
+        208,
+        212,
+        213,
+        242,
+        248,
+        250
+      ],
+      "zone_names": [
+        "Allerton/Pelham Gardens",
+        "Bronxdale",
+        "Country Club",
+        "Parkchester",
+        "Pelham Bay",
+        "Pelham Parkway",
+        "Schuylerville/Edgewater Park",
+        "Soundview/Bruckner",
+        "Soundview/Castle Hill",
+        "Van Nest/Morris Park",
+        "West Farms/Bronx River",
+        "Westchester Village/Unionport"
+      ]
+    },
+    {
+      "region": 2,
+      "borough": "Bronx",
+      "zones": [
+        18,
+        20,
+        31,
+        174,
+        200,
+        220,
+        240,
+        241,
+        254,
+        259
+      ],
+      "zone_names": [
+        "Bedford Park",
+        "Belmont",
+        "Bronx Park",
+        "Norwood",
+        "Riverdale/North Riverdale/Fieldston",
+        "Spuyten Duyvil/Kingsbridge",
+        "Van Cortlandt Park",
+        "Van Cortlandt Village",
+        "Williamsbridge/Olinville",
+        "Woodlawn/Wakefield"
+      ]
+    },
+    {
+      "region": 3,
+      "borough": "Bronx",
+      "zones": [
+        46,
+        51,
+        81,
+        184
+      ],
+      "zone_names": [
+        "City Island",
+        "Co-Op City",
+        "Eastchester",
+        "Pelham Bay Park"
+      ]
+    },
+    {
+      "region": 4,
+      "borough": "Bronx",
+      "zones": [
+        47,
+        59,
+        60,
+        69,
+        78,
+        94,
+        119,
+        136,
+        169,
+        235,
+        247
+      ],
+      "zone_names": [
+        "Claremont/Bathgate",
+        "Crotona Park",
+        "Crotona Park East",
+        "East Concourse/Concourse Village",
+        "East Tremont",
+        "Fordham South",
+        "Highbridge",
+        "Kingsbridge Heights",
+        "Mount Hope",
+        "University Heights/Morris Heights",
+        "West Concourse"
+      ]
+    },
+    {
+      "region": 5,
+      "borough": "Bronx",
+      "zones": [
+        126,
+        147,
+        159,
+        167,
+        168,
+        199
+      ],
+      "zone_names": [
+        "Hunts Point",
+        "Longwood",
+        "Melrose South",
+        "Morrisania/Melrose",
+        "Mott Haven/Port Morris",
+        "Rikers Island"
+      ]
+    },
+    {
+      "region": 6,
+      "borough": "Brooklyn",
+      "zones": [
+        11,
+        21,
+        22,
+        55,
+        108
+      ],
+      "zone_names": [
+        "Bath Beach",
+        "Bensonhurst East",
+        "Bensonhurst West",
+        "Coney Island",
+        "Gravesend"
+      ]
+    },
+    {
+      "region": 7,
+      "borough": "Brooklyn",
+      "zones": [
+        14,
+        67,
+        227,
+        228
+      ],
+      "zone_names": [
+        "Bay Ridge",
+        "Dyker Heights",
+        "Sunset Park East",
+        "Sunset Park West"
+      ]
+    },
+    {
+      "region": 8,
+      "borough": "Brooklyn",
+      "zones": [
+        17,
+        34,
+        36,
+        37,
+        80,
+        112,
+        217,
+        225,
+        255,
+        256
+      ],
+      "zone_names": [
+        "Bedford",
+        "Brooklyn Navy Yard",
+        "Bushwick North",
+        "Bushwick South",
+        "East Williamsburg",
+        "Greenpoint",
+        "South Williamsburg",
+        "Stuyvesant Heights",
+        "Williamsburg (North Side)",
+        "Williamsburg (South Side)"
+      ]
+    },
+    {
+      "region": 9,
+      "borough": "Brooklyn",
+      "zones": [
+        25,
+        33,
+        40,
+        49,
+        52,
+        54,
+        65,
+        66,
+        97,
+        106,
+        181,
+        189,
+        195
+      ],
+      "zone_names": [
+        "Boerum Hill",
+        "Brooklyn Heights",
+        "Carroll Gardens",
+        "Clinton Hill",
+        "Cobble Hill",
+        "Columbia Street",
+        "Downtown Brooklyn/MetroTech",
+        "DUMBO/Vinegar Hill",
+        "Fort Greene",
+        "Gowanus",
+        "Park Slope",
+        "Prospect Heights",
+        "Red Hook"
+      ]
+    },
+    {
+      "region": 10,
+      "borough": "Brooklyn",
+      "zones": [
+        26,
+        89,
+        111,
+        133,
+        190,
+        257
+      ],
+      "zone_names": [
+        "Borough Park",
+        "Flatbush/Ditmas Park",
+        "Green-Wood Cemetery",
+        "Kensington",
+        "Prospect Park",
+        "Windsor Terrace"
+      ]
+    },
+    {
+      "region": 11,
+      "borough": "Brooklyn",
+      "zones": [
+        29,
+        91,
+        123,
+        149,
+        150,
+        154,
+        155,
+        165,
+        178,
+        210
+      ],
+      "zone_names": [
+        "Brighton Beach",
+        "Flatlands",
+        "Homecrest",
+        "Madison",
+        "Manhattan Beach",
+        "Marine Park/Floyd Bennett Field",
+        "Marine Park/Mill Basin",
+        "Midwood",
+        "Ocean Parkway South",
+        "Sheepshead Bay"
+      ]
+    },
+    {
+      "region": 12,
+      "borough": "Brooklyn",
+      "zones": [
+        35,
+        39,
+        63,
+        76,
+        77,
+        177,
+        222
+      ],
+      "zone_names": [
+        "Brownsville",
+        "Canarsie",
+        "Cypress Hills",
+        "East New York",
+        "East New York/Pennsylvania Avenue",
+        "Ocean Hill",
+        "Starrett City"
+      ]
+    },
+    {
+      "region": 13,
+      "borough": "Brooklyn",
+      "zones": [
+        61,
+        62,
+        71,
+        72,
+        85,
+        188
+      ],
+      "zone_names": [
+        "Crown Heights North",
+        "Crown Heights South",
+        "East Flatbush/Farragut",
+        "East Flatbush/Remsen Village",
+        "Erasmus",
+        "Prospect-Lefferts Gardens"
+      ]
+    },
+    {
+      "region": 14,
+      "borough": "Manhattan",
+      "zones": [
+        4,
+        79,
+        107,
+        113,
+        114,
+        125,
+        137,
+        144,
+        148,
+        158,
+        211,
+        224,
+        231,
+        232,
+        249
+      ],
+      "zone_names": [
+        "Alphabet City",
+        "East Village",
+        "Gramercy",
+        "Greenwich Village North",
+        "Greenwich Village South",
+        "Hudson Sq",
+        "Kips Bay",
+        "Little Italy/NoLiTa",
+        "Lower East Side",
+        "Meatpacking/West Village West",
+        "SoHo",
+        "Stuy Town/Peter Cooper Village",
+        "TriBeCa/Civic Center",
+        "Two Bridges/Seward Park",
+        "West Village"
+      ]
+    },
+    {
+      "region": 15,
+      "borough": "Manhattan",
+      "zones": [
+        12,
+        13,
+        45,
+        87,
+        88,
+        103,
+        104,
+        105,
+        209,
+        261
+      ],
+      "zone_names": [
+        "Battery Park",
+        "Battery Park City",
+        "Chinatown",
+        "Financial District North",
+        "Financial District South",
+        "Governor's Island/Ellis Island/Liberty Island",
+        "Governor's Island/Ellis Island/Liberty Island",
+        "Governor's Island/Ellis Island/Liberty Island",
+        "Seaport",
+        "World Trade Center"
+      ]
+    },
+    {
+      "region": 16,
+      "borough": "Manhattan",
+      "zones": [
+        24,
+        41,
+        74,
+        75,
+        151,
+        166,
+        194,
+        238,
+        239
+      ],
+      "zone_names": [
+        "Bloomingdale",
+        "Central Harlem",
+        "East Harlem North",
+        "East Harlem South",
+        "Manhattan Valley",
+        "Morningside Heights",
+        "Randalls Island",
+        "Upper West Side North",
+        "Upper West Side South"
+      ]
+    },
+    {
+      "region": 17,
+      "borough": "Manhattan",
+      "zones": [
+        42,
+        116,
+        152
+      ],
+      "zone_names": [
+        "Central Harlem North",
+        "Hamilton Heights",
+        "Manhattanville"
+      ]
+    },
+    {
+      "region": 18,
+      "borough": "Manhattan",
+      "zones": [
+        43,
+        140,
+        141,
+        202,
+        236,
+        237,
+        262,
+        263
+      ],
+      "zone_names": [
+        "Central Park",
+        "Lenox Hill East",
+        "Lenox Hill West",
+        "Roosevelt Island",
+        "Upper East Side North",
+        "Upper East Side South",
+        "Yorkville East",
+        "Yorkville West"
+      ]
+    },
+    {
+      "region": 19,
+      "borough": "Manhattan",
+      "zones": [
+        48,
+        50,
+        142,
+        143,
+        161,
+        162,
+        163,
+        229,
+        230,
+        233
+      ],
+      "zone_names": [
+        "Clinton East",
+        "Clinton West",
+        "Lincoln Square East",
+        "Lincoln Square West",
+        "Midtown Center",
+        "Midtown East",
+        "Midtown North",
+        "Sutton Place/Turtle Bay North",
+        "Times Sq/Theatre District",
+        "UN/Turtle Bay South"
+      ]
+    },
+    {
+      "region": 20,
+      "borough": "Manhattan",
+      "zones": [
+        68,
+        90,
+        100,
+        164,
+        170,
+        186,
+        234,
+        246
+      ],
+      "zone_names": [
+        "East Chelsea",
+        "Flatiron",
+        "Garment District",
+        "Midtown South",
+        "Murray Hill",
+        "Penn Station/Madison Sq West",
+        "Union Sq",
+        "West Chelsea/Hudson Yards"
+      ]
+    },
+    {
+      "region": 21,
+      "borough": "Manhattan",
+      "zones": [
+        120,
+        127,
+        128,
+        153,
+        243,
+        244
+      ],
+      "zone_names": [
+        "Highbridge Park",
+        "Inwood",
+        "Inwood Hill Park",
+        "Marble Hill",
+        "Washington Heights North",
+        "Washington Heights South"
+      ]
+    },
+    {
+      "region": 22,
+      "borough": "Queens",
+      "zones": [
+        2,
+        27,
+        30,
+        86,
+        117,
+        201
+      ],
+      "zone_names": [
+        "Jamaica Bay",
+        "Breezy Point/Fort Tilden/Riis Beach",
+        "Broad Channel",
+        "Far Rockaway",
+        "Hammels/Arverne",
+        "Rockaway Park"
+      ]
+    },
+    {
+      "region": 23,
+      "borough": "Queens",
+      "zones": [
+        7,
+        8,
+        145,
+        146,
+        179,
+        193,
+        223
+      ],
+      "zone_names": [
+        "Astoria",
+        "Astoria Park",
+        "Long Island City/Hunters Point",
+        "Long Island City/Queens Plaza",
+        "Old Astoria",
+        "Queensbridge/Ravenswood",
+        "Steinway"
+      ]
+    },
+    {
+      "region": 24,
+      "borough": "Queens",
+      "zones": [
+        9,
+        15,
+        16,
+        53,
+        73,
+        92,
+        171,
+        192,
+        252,
+        253
+      ],
+      "zone_names": [
+        "Auburndale",
+        "Bay Terrace/Fort Totten",
+        "Bayside",
+        "College Point",
+        "East Flushing",
+        "Flushing",
+        "Murray Hill-Queens",
+        "Queensboro Hill",
+        "Whitestone",
+        "Willets Point"
+      ]
+    },
+    {
+      "region": 25,
+      "borough": "Queens",
+      "zones": [
+        10,
+        28,
+        121,
+        124,
+        130,
+        134,
+        135,
+        180,
+        197,
+        215,
+        216,
+        258
+      ],
+      "zone_names": [
+        "Baisley Park",
+        "Briarwood/Jamaica Hills",
+        "Hillcrest/Pomonok",
+        "Howard Beach",
+        "Jamaica",
+        "Kew Gardens",
+        "Kew Gardens Hills",
+        "Ozone Park",
+        "Richmond Hill",
+        "South Jamaica",
+        "South Ozone Park",
+        "Woodhaven"
+      ]
+    },
+    {
+      "region": 26,
+      "borough": "Queens",
+      "zones": [
+        19,
+        64,
+        98,
+        101,
+        122,
+        131,
+        175,
+        191
+      ],
+      "zone_names": [
+        "Bellerose",
+        "Douglaston",
+        "Fresh Meadows",
+        "Glen Oaks",
+        "Hollis",
+        "Jamaica Estates",
+        "Oakland Gardens",
+        "Queens Village"
+      ]
+    },
+    {
+      "region": 27,
+      "borough": "Queens",
+      "zones": [
+        38,
+        132,
+        139,
+        203,
+        205,
+        218,
+        219
+      ],
+      "zone_names": [
+        "Cambria Heights",
+        "JFK Airport",
+        "Laurelton",
+        "Rosedale",
+        "Saint Albans",
+        "Springfield Gardens North",
+        "Springfield Gardens South"
+      ]
+    },
+    {
+      "region": 28,
+      "borough": "Queens",
+      "zones": [
+        56,
+        57,
+        70,
+        82,
+        83,
+        93,
+        95,
+        96,
+        102,
+        129,
+        138,
+        157,
+        160,
+        173,
+        196,
+        198,
+        207,
+        226,
+        260
+      ],
+      "zone_names": [
+        "Corona",
+        "Corona",
+        "East Elmhurst",
+        "Elmhurst",
+        "Elmhurst/Maspeth",
+        "Flushing Meadows-Corona Park",
+        "Forest Hills",
+        "Forest Park/Highland Park",
+        "Glendale",
+        "Jackson Heights",
+        "LaGuardia Airport",
+        "Maspeth",
+        "Middle Village",
+        "North Corona",
+        "Rego Park",
+        "Ridgewood",
+        "Saint Michaels Cemetery/Woodside",
+        "Sunnyside",
+        "Woodside"
+      ]
+    },
+    {
+      "region": 29,
+      "borough": "Staten Island",
+      "zones": [
+        5,
+        44,
+        84,
+        99,
+        109,
+        110,
+        118,
+        172,
+        176,
+        204
+      ],
+      "zone_names": [
+        "Arden Heights",
+        "Charleston/Tottenville",
+        "Eltingville/Annadale/Prince's Bay",
+        "Freshkills Park",
+        "Great Kills",
+        "Great Kills Park",
+        "Heartland Village/Todt Hill",
+        "New Dorp/Midland Beach",
+        "Oakwood",
+        "Rossville/Woodrow"
+      ]
+    },
+    {
+      "region": 30,
+      "borough": "Staten Island",
+      "zones": [
+        6,
+        23,
+        115,
+        156,
+        187,
+        206,
+        214,
+        221,
+        245,
+        251
+      ],
+      "zone_names": [
+        "Arrochar/Fort Wadsworth",
+        "Bloomfield/Emerson Hill",
+        "Grymes Hill/Clifton",
+        "Mariners Harbor",
+        "Port Richmond",
+        "Saint George/New Brighton",
+        "South Beach/Dongan Hills",
+        "Stapleton",
+        "West Brighton",
+        "Westerleigh"
+      ]
+    }
+  ]
+}

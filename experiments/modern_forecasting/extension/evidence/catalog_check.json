@@ -1,0 +1,19 @@
+{
+  "catalog": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "checked_at": "2026-12-08T15:55:09.158192+00:00",
+  "sha256": "0e9a581d950bf34cd8b103f176358088c5e2e5fc9a8c888526f7d5076bf1f442",
+  "yellow_2026": [
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07",
+    "2026-08",
+    "2026-09",
+    "2026-10"
+  ],
+  "latest": "2026-10",
+  "fresh_months_accessed": false
+}

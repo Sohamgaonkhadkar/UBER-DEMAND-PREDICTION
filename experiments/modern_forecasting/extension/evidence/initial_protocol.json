@@ -1,0 +1,18 @@
+{
+  "version": "modern_tlc_extended_2",
+  "development_months": ["2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10"],
+  "retrospective_parameter_vintages": ["2025-11-01", "2026-02-01", "2026-05-01", "2026-08-01", "2026-11-01"],
+  "forecast_start_distances": ["1d", "1w", "1m", "3m", "6m"],
+  "target_grid": "Days 1–28, windows at 00:00 and 12:00 America/New_York, 48 quarter hours each, with DST transition dates excluded. Calendar-month subtraction is reversible on these days.",
+  "rolling": "Use the first local midnight of the request issue month as the information cutoff. Use the newest parameter vintage not later than that cutoff.",
+  "fixed": "For each requested start distance, keep one input and parameter vintage from the first request issue month for the entire target period. Score identical targets to rolling.",
+  "feature_release": "Later of first NY-local day of pickup month +3 and the current object's Last-Modified. Original catalog receipts are unavailable for retrospective use. Final freeze may use actually retrieved files only after their recorded acquisition time.",
+  "training": "Sample 6 quarter-hours per valid target day per forecast-start distance, same sampled slots at both spatial resolutions. Fit on eligible months from February 2025 onward. Withhold the latest two eligible labeled months from all fitting for calibration.",
+  "selection": "Minimum mean zone WAPE over the five equally represented rolling May–October development cohorts, subject to no rolling borough WAPE deterioration exceeding 2 percentage points versus baseline. Record fixed performance and comparative uncertainty. Freeze the selected recipe and final parameter artifact before fetching any future evaluation label payload.",
+  "fresh_review_months": ["2026-11", "2026-12", "2027-01"],
+  "fresh_review": "First three consecutive as-yet-unseen TLC months, all required. Historical-vintage reconstruction with frozen recipe and release-gated weights. Separately monitor truly prospective scored forecasts issued after the freeze. Score all five leads and the two vintage designs at the same geo level.",
+  "primary_gate": {"reference": "prior_year", "resolution": 262, "mode": "rolling", "metric": "quarter-hour point WAPE pooled over five requested start distances", "min_relative_gain": 0.05, "bootstrap_lower_gain_pp_gt": 0.0, "max_borough_wape_increase_pp": 2.0, "max_borough_relative_mae_increase": 0.05},
+  "bootstrap": {"block_days": 7, "resamples": 2500, "seed": 713, "pairing": "Keep all five predictions for the same target day in the same resample."},
+  "intervals": "80% and 90% normalized absolute residual quantiles from two eligible calibration months per vintage. Pool zone errors by borough and forecast volume, and keep aggregate residuals separately. Validate marginal coverage and width under both vintages and all five start distances.",
+  "weather": "Excluded. No as-of-current weather fields or realized future weather."
+}

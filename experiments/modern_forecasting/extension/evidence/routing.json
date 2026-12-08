@@ -1,0 +1,12 @@
+{
+  "borough_routing": {
+    "Bronx": "prior_year",
+    "Brooklyn": "adaptive",
+    "Manhattan": "adaptive",
+    "Queens": "seasonal_blend",
+    "Staten Island": "prior_year"
+  },
+  "development_study_sha256": "ba154a05f4f7e99365f30060dc3167db9955ab18c8333e8f0c42c5d32ed345cd",
+  "borough_zone_errors_sha256": "e34394c681b73529224c66175e7ba0a028dcce8de829654492235250da476fbf",
+  "selection": "Minimum zone-level WAPE within each borough subject to guardrails on borough totals. The routing is selected on this development period. Fresh labels were not used."
+}

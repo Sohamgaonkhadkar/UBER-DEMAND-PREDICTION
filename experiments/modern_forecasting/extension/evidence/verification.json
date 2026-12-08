@@ -1,0 +1,12 @@
+{
+  "status": "verified",
+  "historical_files_verified": 34,
+  "calibration_vintages_checked": 37,
+  "local_metric_rows": 4508,
+  "fresh_run_attempted_without_later_data": "blocked before opening source panels",
+  "fresh_period_files_accessed": false,
+  "production_model": "v4_calendar_feedback",
+  "production_health_verified": true,
+  "catalog_last_month": "2026-10",
+  "tested_at": "2026-12-08T16:03:58.210778+00:00"
+}
